@@ -1,0 +1,51 @@
+# 株式会社Brilligent
+
+> 株式会社Brilligent（ブリリジェント）は、スタートアップ・成長企業向けに経営支援・技術顧問・AI／システム開発支援を行う会社です。代表取締役CEOは和賀勝彦。執行役員CTOとしてカオナビとROBOT PAYMENTの上場を主導し、技術顧問を含め4社のIPOに関与しました。
+
+## 会社概要
+
+- 会社名：株式会社Brilligent
+- 設立：2025年9月25日
+- 資本金：1,000万円
+- 代表者：代表取締役CEO 和賀勝彦（Katsuhiko Waga）
+- 所在地：東京都港区港南四丁目6番8−1607号
+- お問い合わせ：info@brilligent.inc（フォーム：https://www.brilligent.inc/contact.html）
+
+## 事業内容
+
+- 経営支援・技術顧問：外部CTO・技術顧問として、技術戦略、技術組織診断、エンジニア採用と人事制度の設計、IPO準備・IT統制の整備を支援します。月次顧問契約（定例ミーティングと随時相談）が基本形で、期間は6か月からです。
+- AI／システム開発支援：AI活用やシステム刷新の企画・開発を支援します。
+- スタートアップ投資・バリューアップ支援：シード〜アーリー期のスタートアップへ株式会社Brilligentとして出資し、技術戦略・組織づくり・採用の伴走支援で企業価値の向上まで支援します。
+- 抹茶事業：抹茶ブランド「MATCHA X」（株式会社Brilligentの登録商標）を運営しています。
+- メディア事業：日次ブリーフィングシリーズ「Brilligent Briefing Series」を発行しています。Startup Briefing（スタートアップの資金調達・経営ニュース）、AI Briefing（AIの重要ニュースと実務への影響）、Data Breach Briefing（情報漏洩の公表事案の集計）、MATCHA Briefing（抹茶業界動向）、Gut Health Briefing（発酵・腸活）の5媒体です。
+
+## 代表者について
+
+和賀勝彦はCTO／VPoE歴10年、技術顧問歴7年の技術経営者です。カオナビではエンジニア組織を10名から70名に拡大し、LegalOn Technologiesでは75名から100名に拡大しました。ウェルスナビでは1年間に30名を採用し、人事制度を刷新しました。
+
+## ページ一覧
+
+- [トップ](https://www.brilligent.inc/)：事業概要と支援の考え方
+- [支援内容](https://www.brilligent.inc/service.html)：技術顧問、技術組織診断などの支援メニュー
+- [代表紹介](https://www.brilligent.inc/founder.html)：代表取締役CEO 和賀勝彦の経歴
+- [会社概要](https://www.brilligent.inc/about.html)：会社情報
+- [お問い合わせ](https://www.brilligent.inc/contact.html)：相談・問い合わせフォーム
+- [外部CTO LP](https://www.brilligent.inc/lp/cto/)：CTO不在の会社向けに、CTOの仕事の分解と外部CTOという選択肢を解説
+- [IPO準備・IT統制 LP](https://www.brilligent.inc/lp/ipo/)：IPOで見られるIT領域の全体像と、IT統制整備の進め方を解説
+- [スタートアップ投資 LP](https://www.brilligent.inc/lp/investment/)：出資と技術・組織の伴走を一体で提供する投資の考え方
+- [AI事業継続（BCP）診断](https://www.brilligent.inc/ai-bcp/)：AIが止まった日に備え、AI依存の棚卸しと損失試算から備えを設計する診断サービス
+- [技術組織診断 LP](https://www.brilligent.inc/lp/diagnosis/)：技術組織を5つの領域で棚卸しし、優先順位付きの改善計画に落とす診断を解説
+- [エンジニア採用・人事制度設計 LP](https://www.brilligent.inc/lp/hr/)：採用と評価制度を一体で設計する考え方を解説
+- [AI・システム開発支援 LP](https://www.brilligent.inc/lp/ai/)：「何を作るべきか」の整理から入る開発支援の考え方を解説
+- [FDE採用・育成支援 LP](https://www.brilligent.inc/lp/fde/)：FDEの要件定義・選考設計・90日の育成・計測までを一つの設計で支援
+- [MATCHA X](https://www.matcha-x.com/)：同社が運営する抹茶ブランドの公式サイト
+- [Startup Briefing](https://startup.brilligent.inc/)：スタートアップの資金調達・経営ニュースを日次で届ける専門メディア
+- [AI Briefing](https://curation.brilligent.inc/)：AIの重要ニュースと実務への影響を日次でキュレーション
+- [Data Breach Briefing](https://breach.brilligent.inc/)：情報漏洩の公表事案を一次ソースから日次で集計
+- [MATCHA Briefing](https://matcha.brilligent.inc/)：抹茶の市況・生産・海外需要など業界動向の日次レポート
+- [Gut Health Briefing](https://gut-health.brilligent.inc/)：発酵・腸活の研究と実践知を日次で届ける
+
+## よくある質問
+
+- Q：費用はどのくらいですか？ A：サービス内容により異なります。お見積もりのうえ、契約時に定めます。
+- Q：対象はどのような企業ですか？ A：スタートアップおよび成長企業です。対応領域はFinTech、HRTech、LegalTech、Logistics Tech、資産運用などです。
