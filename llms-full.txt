@@ -76,7 +76,7 @@ Brilligentが日次で発行する、専門テーマ別のブリーフィング�
 Startup Briefing：スタートアップの資金調達・経営ニュースを日次で届ける専門メディア（https://startup.brilligent.inc/） 
 AI Briefing：AIの重要ニュースと実務への影響を、日次でキュレーション（https://curation.brilligent.inc/） 
 Data Breach Briefing：情報漏洩の公表事案を、一次ソースから日次で集計（https://breach.brilligent.inc/） 
-MATCHA Briefing：抹茶の市況・生産・海外需要など、業界動向の日次レポート（https://matcha.brilligent.inc/） 
+MATCHA Briefing：抹茶の市況・生産・海外需要など、業界動向の日次レポート（https://briefing.matcha-x.com/） 
 Gut Health Briefing：発酵・腸活の研究と実践知を、日次で届ける（https://gut-health.brilligent.inc/） 
 
 MATCHA X 

@@ -42,7 +42,7 @@
 - [Startup Briefing](https://startup.brilligent.inc/)：スタートアップの資金調達・経営ニュースを日次で届ける専門メディア
 - [AI Briefing](https://curation.brilligent.inc/)：AIの重要ニュースと実務への影響を日次でキュレーション
 - [Data Breach Briefing](https://breach.brilligent.inc/)：情報漏洩の公表事案を一次ソースから日次で集計
-- [MATCHA Briefing](https://matcha.brilligent.inc/)：抹茶の市況・生産・海外需要など業界動向の日次レポート
+- [MATCHA Briefing](https://briefing.matcha-x.com/)：抹茶の市況・生産・海外需要など業界動向の日次レポート
 - [Gut Health Briefing](https://gut-health.brilligent.inc/)：発酵・腸活の研究と実践知を日次で届ける
 
 ## よくある質問
