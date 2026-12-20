@@ -307,3 +307,11 @@ section.block.soft .issue-list li{background:#fff}
 .lp-banner .lb-sub{display:block;font-size:13.5px;color:rgba(255,255,255,.85);margin-top:5px;line-height:1.6}
 .lp-banner .lb-go{flex-shrink:0;background:#fff;color:#143626;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;white-space:nowrap}
 @media(max-width:640px){.lp-banner{flex-direction:column;align-items:flex-start;gap:14px;padding:20px}.lp-banner .lb-title{font-size:18px}}
+
+/* service categories (2026-12-20) */
+.cat-group{background:#eef3f0;border:1px solid #d8e2dc;border-radius:14px;padding:26px 26px 30px;margin-bottom:26px}
+.cat-group:last-of-type{margin-bottom:0}
+.cat-title{font-size:21px;font-weight:800;margin:0 0 18px;padding-bottom:10px;border-bottom:2px solid var(--accent)}
+.service-cat{background:var(--accent);color:#fff;font-size:21px;font-weight:800;line-height:1.5;margin:60px 0 0;padding:12px 18px;border-radius:10px}
+.service-cat:first-of-type{margin-top:16px}
+@media(max-width:820px){.cat-title{font-size:19px}.service-cat{font-size:19px}.cat-group{padding:20px 16px 24px}}

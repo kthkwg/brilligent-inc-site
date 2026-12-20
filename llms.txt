@@ -38,6 +38,7 @@
 - [エンジニア採用・人事制度設計 LP](https://www.brilligent.inc/lp/hr/)：採用と評価制度を一体で設計する考え方を解説
 - [AI・システム開発支援 LP](https://www.brilligent.inc/lp/ai/)：「何を作るべきか」の整理から入る開発支援の考え方を解説
 - [FDE採用・育成支援 LP](https://www.brilligent.inc/lp/fde/)：FDEの要件定義・選考設計・90日の育成・計測までを一つの設計で支援
+- [AI駆動開発エンジニア育成支援](https://www.brilligent.inc/service.html#aidd)：デジタル庁の実践ガイドブックの原則を自社の開発実践に落とし込んだ、開発組織向けのエンジニア育成支援。中核教材「AI駆動開発実践講座」（全30レッスン・確認テスト50問・ワークシート）、OEM提供にも対応
 - [MATCHA X](https://www.matcha-x.com/)：同社が運営する抹茶ブランドの公式サイト
 - [Startup Briefing](https://startup.brilligent.inc/)：スタートアップの資金調達・経営ニュースを日次で届ける専門メディア
 - [AI Briefing](https://curation.brilligent.inc/)：AIの重要ニュースと実務への影響を日次でキュレーション
