@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>生成AIモデルDB｜主要モデルの料金・文脈長を公式情報で比較 — 株式会社Brilligent</title>
+<meta name="description" content="Anthropic、OpenAI、Google、xAI、Meta、Genspark、Microsoftの主要生成AIモデルについて、料金・文脈長・対応機能を各ベンダーの公式ドキュメントで確認して整理したデータベース。">
+<link rel="icon" href="https://www.brilligent.inc/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700;900&family=Noto+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#181d21; --paper:#eae5d8; --card:#f2eee3; --line:#c9c2ae; --navy:#26436b; --red:#b3402a; --yellow:#f3cf5d;}
+*{margin:0; padding:0; box-sizing:border-box;}
+body{background:var(--paper); color:var(--ink); font-family:"Noto Sans JP", sans-serif; font-size:15px; line-height:1.75;}
+.wrap{max-width:1080px; margin:0 auto; padding:0 20px 56px;}
+a{color:var(--navy);}
+.site-header{position:sticky; top:0; z-index:100; background:rgba(234,229,216,.9); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-bottom:3px double var(--ink); margin:0 -20px; padding:0 20px;}
+.utility{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-family:"JetBrains Mono", monospace; font-size:11px; letter-spacing:.08em; padding:7px 0 5px; border-bottom:1px solid var(--line);}
+.masthead{padding:14px 0 12px;}
+.brand{font-family:"JetBrains Mono", monospace; font-size:11px; letter-spacing:.22em; color:var(--navy); font-weight:700;}
+h1{font-family:"Noto Serif JP", serif; font-weight:900; font-size:34px; letter-spacing:.04em; line-height:1.3;}
+.tagline{font-size:13px; color:#4a4640; margin-top:2px;}
+.hnav{display:flex; gap:18px; flex-wrap:wrap; margin-top:10px; font-size:13px; font-weight:500;}
+.hnav a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); padding-bottom:1px;}
+.hnav a:hover{color:var(--navy); border-color:var(--navy);}
+.hero{padding:30px 0 8px;}
+.hero .kicker{font-family:"JetBrains Mono", monospace; font-size:11px; letter-spacing:.18em; color:var(--red); font-weight:700;}
+.hero h2{font-family:"Noto Serif JP", serif; font-weight:900; font-size:27px; line-height:1.5; margin:8px 0 10px;}
+.hl{background:linear-gradient(transparent 62%, var(--yellow) 62%); padding:0 2px;}
+.hero p{max-width:760px; font-size:14.5px;}
+.meta-line{font-family:"JetBrains Mono", monospace; font-size:11.5px; letter-spacing:.06em; margin-top:12px; color:#4a4640;}
+.filters{display:flex; gap:8px; flex-wrap:wrap; margin:22px 0 4px;}
+.chip{font-family:"Noto Sans JP", sans-serif; font-size:12.5px; font-weight:500; background:var(--card); color:var(--ink); border:1px solid var(--ink); padding:5px 13px; cursor:pointer;}
+.chip.on{background:var(--ink); color:var(--paper);}
+.vsec{margin-top:34px;}
+.vhead{display:flex; align-items:baseline; gap:12px; border-top:2px solid var(--ink); border-bottom:1px solid var(--line); padding:10px 0 8px; flex-wrap:wrap;}
+.vnum{font-family:"JetBrains Mono", monospace; font-weight:700; color:var(--red); font-size:14px;}
+.vhead h2{font-family:"Noto Serif JP", serif; font-weight:900; font-size:22px;}
+.vdocs{margin-left:auto; font-size:12px;}
+.vnote{font-size:13.5px; margin:10px 0 4px; max-width:820px;}
+.mgrid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px;}
+@media (max-width:760px){.mgrid{grid-template-columns:1fr;} h1{font-size:27px;} .hero h2{font-size:22px;}}
+.mcard{background:var(--card); border:1px solid var(--line); padding:16px 18px 14px;}
+.mhead{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;}
+.mhead h3{font-family:"Noto Serif JP", serif; font-weight:700; font-size:18.5px;}
+.tier{font-family:"JetBrains Mono", monospace; font-size:10.5px; font-weight:700; letter-spacing:.08em; background:var(--ink); color:var(--paper); padding:2px 8px;}
+.tagline{font-size:13px; color:#3d3a34; margin:5px 0 10px;}
+.srow{display:flex; gap:10px; border-top:1px dotted var(--line); padding:5px 0; font-size:13px;}
+.skey{font-family:"JetBrains Mono", monospace; font-size:11px; letter-spacing:.05em; color:var(--navy); font-weight:700; min-width:86px; padding-top:2px;}
+.pv{font-weight:700;}
+.pu{font-size:11px; color:#4a4640; font-weight:500;}
+.punit{display:block; font-size:11px; color:#4a4640;}
+.caps{display:flex; gap:5px; flex-wrap:wrap; margin:9px 0 4px;}
+.cap{font-size:11px; border:1px solid var(--line); padding:1px 7px; background:rgba(255,255,255,.35);}
+.best{font-size:13px; margin-top:7px;}
+.bkey{font-family:"JetBrains Mono", monospace; font-size:11px; font-weight:700; color:var(--navy); display:block; letter-spacing:.05em;}
+.pnote{font-size:12px; color:var(--red); margin-top:7px;}
+.src{font-size:12px; margin-top:9px; border-top:1px dotted var(--line); padding-top:7px;}
+.cmp-sec{margin-top:30px;}
+.cmp-wrap{overflow-x:auto; margin-top:12px;}
+table.cmp{border-collapse:collapse; width:100%; min-width:640px; background:var(--card); font-size:13.5px;}
+table.cmp th, table.cmp td{border:1px solid var(--line); padding:7px 10px; text-align:center;}
+table.cmp thead th{font-family:"Noto Serif JP", serif; font-weight:700; background:rgba(38,67,107,.08); white-space:nowrap;}
+table.cmp tbody th{text-align:left; font-weight:500; white-space:nowrap;}
+table.cmp td{font-size:15px;}
+.cm-◎{color:var(--navy); font-weight:700;}
+.cm-×{color:var(--red);}
+.cmp-sum{font-size:13.5px; margin-top:10px;}
+.note-box{border:1px solid var(--ink); padding:16px 18px; margin-top:38px; background:rgba(255,255,255,.25);}
+.note-box h2{font-family:"Noto Serif JP", serif; font-size:17px; font-weight:700; margin-bottom:6px;}
+.note-box p, .note-box li{font-size:13px;}
+.note-box ul{padding-left:18px;}
+footer{border-top:3px double var(--ink); margin-top:40px; padding-top:16px; font-size:12.5px;}
+footer .fb{font-family:"JetBrains Mono", monospace; font-size:11px; letter-spacing:.2em; color:var(--navy); font-weight:700;}
+footer nav{display:flex; gap:16px; flex-wrap:wrap; margin:8px 0;}
+footer nav a{color:var(--ink);}
+.disc{color:#4a4640; font-size:12px; margin-top:8px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="site-header">
+  <div class="utility">
+    <span>GENERATIVE AI MODEL DATABASE</span>
+    <span>最終確認：2026年12月21日</span>
+    <span>// 全35モデル・8ベンダー</span>
+  </div>
+  <div class="masthead">
+    <div class="brand">BRILLIGENT</div>
+    <h1>生成AIモデルDB</h1>
+    <div class="tagline">主要生成AIモデルの料金・文脈長・対応機能を、公式情報で確認して整理する</div>
+    <nav class="hnav">
+      <a href="https://curation.brilligent.inc/">AI Briefing（AIニュース）</a>
+      <a href="#tokui">得意不得意マップ</a>
+      <a href="https://www.brilligent.inc/">株式会社Brilligent</a>
+      <a href="#about-data">このDBについて</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="kicker">// OFFICIAL-SOURCE FIRST</div>
+  <h2>モデルの比較は、<span class="hl">公式ドキュメントの数字</span>から。</h2>
+  <p>Anthropic、OpenAI、Google、xAI、Meta、Genspark、Microsoft、DeepSeekの主要モデルについて、料金、文脈長、最大出力、対応機能を各ベンダーの公式ページで確認し、1つの表に整理しました。料金は特記がない限り、APIの100万トークンあたりのUSD価格（入力／出力）です。シート課金やクレジット制のサービスは、その旨と公式の料金体系を併記しています。</p>
+  <div class="meta-line">LAST CHECKED: 2026-12-21 ／ SOURCES: OFFICIAL DOCS ONLY</div>
+</section>
+
+<section class="cmp-sec" id="tokui">
+  <div class="vhead">
+    <span class="vnum">00</span>
+    <h2>得意不得意マップ</h2>
+  </div>
+  <p class="vnote">主要6モデルについて、用途ごとの向き不向きを相対評価で整理しました。記号は ◎（得意）／○（対応可）／△（やや弱い）／×（非対応）の4段階です。<b>ベンチマークの実測値ではなく、使い分けの目安</b>としてご覧ください。</p>
+  <div class="cmp-wrap">
+  <table class="cmp">
+    <thead><tr><th>軸</th><th>Muse</th><th>Claude Fable 5.2</th><th>GPT-6.3 Astra</th><th>Gemini 4 Neon</th><th>Grok 4.7</th><th>DeepSeek V4.1</th></tr></thead>
+    <tbody><tr><th>文章・日本語</th><td class="cm-◎">◎</td><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-△">△</td></tr><tr><th>コード開発</th><td class="cm-○">○</td><td class="cm-◎">◎</td><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-○">○</td></tr><tr><th>調べ物・検索</th><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-◎">◎</td><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-△">△</td></tr><tr><th>画像・動画</th><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-◎">◎</td><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-×">×</td></tr><tr><th>作業の実行・エージェント</th><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-△">△</td><td class="cm-○">○</td></tr><tr><th>連携・日常使い</th><td class="cm-◎">◎</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-◎">◎</td><td class="cm-△">△</td><td class="cm-△">△</td></tr><tr><th>コスパ</th><td class="cm-◎">◎</td><td class="cm-△">△</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-○">○</td><td class="cm-◎">◎</td></tr></tbody>
+  </table>
+  </div>
+  <p class="cmp-sum">一言まとめ：<b>Muse</b>＝実行と連携／<b>Claude</b>＝文章とコード／<b>ChatGPT</b>＝万能／<b>Gemini</b>＝調査とGoogle連携／<b>Grok</b>＝速報とX連携／<b>DeepSeek</b>＝低価格のコード・推論</p>
+</section>
+
+<div class="filters" id="filters">
+  <button class="chip on" data-f="all">すべて</button>
+  <button class="chip" data-f="anthropic">Anthropic（Claude）</button><button class="chip" data-f="openai">OpenAI</button><button class="chip" data-f="google">Google（Gemini）</button><button class="chip" data-f="xai">xAI（Grok）</button><button class="chip" data-f="meta">Meta</button><button class="chip" data-f="genspark">Genspark</button><button class="chip" data-f="microsoft">Microsoft（Copilot）</button><button class="chip" data-f="deepseek">DeepSeek</button>
+</div>
+
+<section class="vsec" id="v-anthropic">
+    <div class="vhead">
+      <span class="vnum">01</span>
+      <h2>Anthropic（Claude）</h2>
+      <a class="vdocs" href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">全モデルがテキスト＋画像入力、テキスト出力、多言語、ビジョン、ツール使用に対応。公式の案内は「迷ったら Opus 5.5 から。高度な推論や長期のエージェント作業には Fable 5.2」。このほか認証が必要な Claude Mythos 5.2（Fable 5.2 と同スペック・同価格）がアクティブとして掲載されている。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="anthropic">
+        <div class="mhead"><h3>Claude Fable 5.2</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">高度な推論と、長時間にわたるエージェント型の作業のための最上位モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$8 <span class="pu">入力</span> ／ $40 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span><span class="cap">適応的思考（常時有効）</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>最も難しい推論、長期の自律エージェント作業。Opus 5.5 を高 effort で回しても評価基準に届かない場合の選択肢</p>
+        
+        <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="anthropic">
+        <div class="mhead"><h3>Claude Mythos 5.2</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">Fable 5.2 と同スペック・同価格で、利用には認証が必要なモデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$8 <span class="pu">入力</span> ／ $40 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>認証済みユーザー向け。Fable 5.2 と同価格・同文脈長で提供されるモデル</p>
+        <p class="pnote">ステータスはアクティブ（認証が必要）。Claude API／Amazon Bedrock／Google Cloud／Microsoft Foundry で提供</p>
+        <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="anthropic">
+        <div class="mhead"><h3>Claude Opus 5.5</h3><span class="tier">標準</span></div>
+        <p class="tagline">長時間のエージェント型コーディングとナレッジワーク向け。公式が「まずここから」と案内する標準モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$4 <span class="pu">入力</span> ／ $20 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span><span class="cap">適応的思考（常時有効）</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>ほとんどのワークロードの起点。コーディングと知識作業の主力</p>
+        
+        <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="anthropic">
+        <div class="mhead"><h3>Claude Sonnet 5.5</h3><span class="tier">標準</span></div>
+        <p class="tagline">速度と知能のバランスが最も良いモデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$2 <span class="pu">入力</span> ／ $10 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span><span class="cap">適応的思考</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>日常のエージェント作業・文章生成を速く回したいとき</p>
+        
+        <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="anthropic">
+        <div class="mhead"><h3>Claude Haiku 5.5</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">分類・抽出・振り分けなど、大量処理と低遅延が要るタスク向けの最速モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.1 <span class="pu">入力</span> ／ $0.5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span><span class="cap">適応的思考</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>分類・抽出・ルーティングなど単価が効く反復処理</p>
+        <p class="pnote">下限価格（〜）</p>
+        <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-openai">
+    <div class="vhead">
+      <span class="vnum">02</span>
+      <h2>OpenAI</h2>
+      <a class="vdocs" href="https://developers.openai.com/api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">全モデルがテキスト＋画像入力、多言語、ビジョンに対応し、Responses API と SDK で提供される。旗艦は GPT-6.3 Astra、バランス型は GPT-6.2 Sol。専用ラインとして、サイバー防御向けの Daybreak（GPT-6-Cyber 等）とライフサイエンス向け GPT-Rosalind がある。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="openai">
+        <div class="mhead"><h3>GPT-6.3 Astra</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">最も難しいプロジェクトを最初から最後まで担う、最も高性能な旗艦モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$8 <span class="pu">入力</span> ／ $40 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.05M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年5月18日</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">関数呼び出し</span><span class="cap">Web検索</span><span class="cap">ファイル検索</span><span class="cap">コンピュータ操作</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>最も要求の高い推論・コーディング作業</p>
+        
+        <p class="src">出典：<a href="https://developers.openai.com/api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="openai">
+        <div class="mhead"><h3>GPT-6.2 Sol</h3><span class="tier">標準</span></div>
+        <p class="tagline">コーディングから大規模なエージェント運用まで、日常業務の主力モデル。知能とコストのバランス型</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$2 <span class="pu">入力</span> ／ $10 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.05M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月1日</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">関数呼び出し</span><span class="cap">Web検索</span><span class="cap">ファイル検索</span><span class="cap">コンピュータ操作</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>複雑な作業をコストを抑えて回したいとき、日常業務全般</p>
+        
+        <p class="src">出典：<a href="https://developers.openai.com/api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="openai">
+        <div class="mhead"><h3>GPT-6.1 Terra</h3><span class="tier">標準</span></div>
+        <p class="tagline">視覚的推論、精密なコンピュータ操作、自然な文章に強い高速モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$1 <span class="pu">入力</span> ／ $5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.05M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月1日</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">関数呼び出し</span><span class="cap">Web検索</span><span class="cap">ファイル検索</span><span class="cap">コンピュータ操作</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>画面操作系エージェント、画像を含む推論、文章生成</p>
+        
+        <p class="src">出典：<a href="https://developers.openai.com/api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="openai">
+        <div class="mhead"><h3>GPT-6 Luna</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">コスト重視・大量処理向けの最も効率的なモデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.1 <span class="pu">入力</span> ／ $0.5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.05M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年5月18日</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">関数呼び出し</span><span class="cap">Web検索</span><span class="cap">ファイル検索</span><span class="cap">コンピュータ操作</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>定型タスクの大量処理、コスト最優先の用途</p>
+        
+        <p class="src">出典：<a href="https://developers.openai.com/api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-google">
+    <div class="vhead">
+      <span class="vnum">03</span>
+      <h2>Google（Gemini）</h2>
+      <a class="vdocs" href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">主力は最上位の Gemini 4 Carbon、Gemini 4 Neon、効率型の Gemini 4 Argon、日常向けの Gemini 4 Hydrogen、Gemini Helium（いずれも文脈1M）、Gemini 3.8 Flash。専用モデルは世代交代が進み、音声対話は Gemini Live 1／Live Duplex 1／Gemini 4 Live、TTS は Gemini 3.8 Flash TTS／Flash-Lite TTS、画像生成は Nano Banana 3／2.1 系、動画は Gemini Omni 1.2 Flash（gemini-omni-1.2-flash）、文字起こしは Gemini Transcribe 1／Transcribe Live 1（旧 Gemini 3.5 Transcribe は旧世代となり移行が推奨される）。このほかワールド生成の Genie 4、音楽生成の Lyria 4 がある。Gemini 4 Argon は非推奨となり2026年12月15日にAI Studioで選択不可、APIはCarbonへ自動移行する。Imagen 4 は終了、Lyria RealTime は2026年12月15日に終了。Gemini 2.5 系は廃止となり、2.5 Flash へのリクエストは 3.5 Flash-Lite へ、2.5 Pro は 3.8 Flash へ自動移行する。Gemini 4 Carbon／Argon は2026年12月1日から通常価格 $4／$20。2027年1月12日から全 Gemini 4 モデルでキャッシュ書き込みが基本入力価格の1.25倍になることが料金ページで予告されている。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini 4 Carbon</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">最も強力な推論モデル。複雑なソフトウェア開発、マルチモーダルな知識作業、科学的推論、サイバーセキュリティ防御向け</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$4 <span class="pu">入力</span> ／ $20 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">Google検索グラウンディング</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>複雑なソフトウェア開発、数学・科学の問題解決、自律型マルチステップエージェント、最大1Mトークンの長尺生成</p>
+        <p class="pnote">2026年11月30日までの導入価格 $2 / $10 は終了し、2026年12月1日から通常価格 $4 / $20 に移行</p>
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini 4 Neon</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">フロンティアレベルの知能と高速なエンドツーエンドのタスク完了。複雑なソフトウェア開発、知識作業、科学ワークフロー向け</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$3 <span class="pu">入力</span> ／ $15 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">Google検索グラウンディング</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>複雑なソフトウェア開発、知識作業、科学ワークフローを速く完了したいとき</p>
+        
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini 4 Argon</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">効率的な Gemini 4 フロンティア推論モデル。Carbon より高速でターンあたりのトークン消費が少ない</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$4 <span class="pu">入力</span> ／ $20 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">Google検索グラウンディング</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>複雑なコーディング、エージェント処理、数学・科学タスクを効率よく回したいとき</p>
+        <p class="pnote">非推奨：2026年12月15日にGoogle AI Studioで選択不可となり、APIリクエストはGemini 4 Carbon（$4 / $20）へ自動移行。2026年11月30日までの導入価格 $2 / $10 は終了し、2026年12月1日から通常価格 $4 / $20</p>
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini Helium</h3><span class="tier">標準</span></div>
+        <p class="tagline">最高水準の知能を速度と効率で。高ボリュームなワークロード、並列サブエージェント、複雑な日常タスク向け。思考レベルは5段階で調整でき、動画処理が既定で自動</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$1.5 <span class="pu">入力</span> ／ $7.5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">Google検索グラウンディング</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>大量処理や並列サブエージェントを使う複雑な日常タスクを、速く効率よく回したいとき</p>
+        
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini 4 Hydrogen</h3><span class="tier">標準</span></div>
+        <p class="tagline">最先端の知能を誰にでも。日常のコーディングとエージェント型ワークフロー向けの速度と効率</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$1.5 <span class="pu">入力</span> ／ $7.5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">Google検索グラウンディング</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>日常のエージェント作業・文章生成を速く回したいとき</p>
+        
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini 3.8 Flash</h3><span class="tier">標準</span></div>
+        <p class="tagline">最も知能の高い Flash モデル。長期のソフトウェア開発と自律エージェント向け</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.75 <span class="pu">入力</span> ／ $3.75 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">マルチモーダル</span><span class="cap">Google検索グラウンディング</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>企業の複雑なワークフロー、エージェント処理を速く回したいとき</p>
+        <p class="pnote">期間限定価格：2026年12月31日まで $0.75 / $3.75。2027年1月1日から $1.50 / $7.50</p>
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="google">
+        <div class="mhead"><h3>Gemini 3.1 Pro</h3><span class="tier">標準</span></div>
+        <p class="tagline">第3世代 Pro モデル。マルチモーダル理解、エージェント機能、バイブコーディング向け（プレビュー提供）</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$2 <span class="pu">入力</span> ／ $12 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">マルチモーダル</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>Pro 系が必要な高度タスクの評価用</p>
+        <p class="pnote">プロンプト200kトークン以下の標準価格。200k超は入力 $4 / 出力 $18</p>
+        <p class="src">出典：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-xai">
+    <div class="vhead">
+      <span class="vnum">04</span>
+      <h2>xAI（Grok）</h2>
+      <a class="vdocs" href="https://docs.x.ai/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">テキスト／コードは Grok 4.7 に一本化され、音声と画像・動画は専用 API で提供される。検索ツールを有効にしない限り、学習データ以降の出来事は知らない点に注意。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="xai">
+        <div class="mhead"><h3>Grok 4.7</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">コードとその他すべてのための旗艦モデル。エージェント型ツール呼び出しと調整可能な推論</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$2 <span class="pu">入力</span> ／ $6 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">500,000 トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年5月</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">ツール呼び出し</span><span class="cap">推論（調整可能）</span><span class="cap">Web検索 / X検索（サーバー側ツール）</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>コーディング全般とエージェント作業。xAI 公式は「コードを含むそれ以外すべては Grok 4.7」と案内</p>
+        
+        <p class="src">出典：<a href="https://docs.x.ai/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="xai">
+        <div class="mhead"><h3>Grok Voice API</h3><span class="tier">専用</span></div>
+        <p class="tagline">リアルタイム会話・音声認識・音声合成の専用 API</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">音声対話</span><span class="cap">音声合成</span><span class="cap">音声認識</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>音声エージェント、通話の文字起こし、読み上げ</p>
+        <p class="pnote">音声対音声 $0.08/分、音声合成 $15/100万文字、音声認識 $0.10〜0.20/時間</p>
+        <p class="src">出典：<a href="https://docs.x.ai/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="xai">
+        <div class="mhead"><h3>Grok Imagine API</h3><span class="tier">専用</span></div>
+        <p class="tagline">画像と動画の生成・編集 API</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">画像生成・編集</span><span class="cap">動画生成</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>画像・動画コンテンツの生成</p>
+        <p class="pnote">画像 1K/2K $0.02/枚〜、動画 480p〜1080p $0.02/秒〜</p>
+        <p class="src">出典：<a href="https://docs.x.ai/docs/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-meta">
+    <div class="vhead">
+      <span class="vnum">05</span>
+      <h2>Meta</h2>
+      <a class="vdocs" href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">Muse シリーズは役割分担型のポートフォリオ：最難課題向け Muse Wonder、コーディングとエージェント向け Muse Spark、反復作業向けの最小・最効率モデル Muse Ember（Meta 公式ブログ、2026年11月9日）。Ember は現行バージョン 1.1（$0.07／$0.35、長文脈プレミアムなし）が加わり、1.0 も併存する。Ember／Spark／Wonder は Google Cloud と Oracle Cloud でも提供される。3モデルとも文脈1,048,576トークン、テキスト・画像・音声・動画・PDF入力に対応。今回も Meta ブログの取得がブロックされたためブログ由来の内容は前回検証済みを維持し、価格は公式料金ページ（dev.meta.ai）で確認した。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="meta">
+        <div class="mhead"><h3>Muse Wonder</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">複雑なソフトウェア工学と長期のエージェント作業のための最上位推論モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$4 <span class="pu">入力</span> ／ $20 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.04858M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">コーディング</span><span class="cap">エージェント作業</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>最も難しい課題、複雑なソフトウェア工学、長時間のエージェント実行。判断が要る作業は Wonder、反復作業は Ember との使い分けが公式の案内</p>
+        <p class="pnote">キャッシュ入力 $0.20 / MTok。Meta Model API で提供</p>
+        <p class="src">出典：<a href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="meta">
+        <div class="mhead"><h3>Muse Spark 1.3</h3><span class="tier">標準</span></div>
+        <p class="tagline">コーディングとエージェント型ワークフローのための Muse シリーズ中位モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$1.25 <span class="pu">入力</span> ／ $4.25 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.04858M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">PDF入力</span><span class="cap">コーディング</span><span class="cap">エージェント作業</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>コーディングとエージェント作業全般。最難課題は Muse Wonder、反復作業は Muse Ember との使い分けが公式の案内</p>
+        
+        <p class="src">出典：<a href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="meta">
+        <div class="mhead"><h3>Muse Ember 1.1</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">Ember の現行バージョン。1.0 より低価格になり、長文脈プレミアムがなくなった最小・最効率モデル</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.07 <span class="pu">入力</span> ／ $0.35 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">ツール呼び出し</span><span class="cap">コーディングサブタスク</span><span class="cap">振り分け</span><span class="cap">抽出</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>定型の反復作業を最も安いモデルに寄せたいとき。文脈長による割増がないため長文ドキュメントの反復処理とも相性がよい</p>
+        <p class="pnote">キャッシュ入力 $0.002 / MTok。長文脈プレミアムなし（文脈長によらず同額）。価格は Meta Model API 公式料金ページ（dev.meta.ai）で確認。旧 Ember 1.0 も併存</p>
+        <p class="src">出典：<a href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="meta">
+        <div class="mhead"><h3>Muse Ember</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">最小・最も効率的なモデル。複雑な推論の実行と、エージェントが毎日繰り返す作業のために設計（2026年11月9日公開）</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.1 <span class="pu">入力</span> ／ $0.5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1.04858M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">512,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">音声入力</span><span class="cap">動画入力</span><span class="cap">ツール呼び出し</span><span class="cap">コーディングサブタスク</span><span class="cap">振り分け</span><span class="cap">抽出</span><span class="cap">長文ドキュメント解析</span><span class="cap">コンピュータ操作</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>定型の反復作業を安いモデルに寄せ、判断が要る所だけ上位モデルを使う振り分け設計。契約レビューやコードのサブタスクなど</p>
+        <p class="pnote">キャッシュ入力 $0.004 / MTok。Meta Model API および Muse Code で提供、Responses API 対応。入力200kトークン超は長文料金（$0.30 / $1.50）。現行バージョンは Ember 1.1（$0.07 / $0.35、長文脈プレミアムなし）で、1.0 も併存</p>
+        <p class="src">出典：<a href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-genspark">
+    <div class="vhead">
+      <span class="vnum">06</span>
+      <h2>Genspark</h2>
+      <a class="vdocs" href="https://www.genspark.ai/business/pricing?to=pricing&amp;from=%2Ffr%2Fagents%2Fgenspark-super-agent" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">単一モデルではなく、80以上のモデルを Mixture-of-Agents で束ねる統合ワークスペース。現行世代は AI Workspace 6.0（2026年7月）で、記憶レイヤー SecondBrain、知能エンジン Super Agent、ビルド／オフィス／コンテンツの各スイート、協働レイヤー GenTeam の4層構成。料金はトークン単価ではなくプラン＋クレジット制（Plus は本人の利用プラン）。新機能は公式ブログと Newsroom で随時発表され、このダッシュボードの日次更新でも確認対象に含まれる。Newsroom の最新掲載は2026年12月7日付けユーザー事例で、前回確認以降の新製品・新機能発表なし。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="genspark">
+        <div class="mhead"><h3>Genspark Super Agent（AI Workspace 6.0）</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">80以上のモデルを Mixture-of-Agents で束ねる統合ワークスペースの知能エンジン。現行世代は AI Workspace 6.0（2026年7月発表）</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">マルチモデル自動選択</span><span class="cap">エージェント実行</span><span class="cap">SecondBrain（記憶）</span><span class="cap">GenTeam（協働）</span><span class="cap">AI電話</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>調査から成果物（スライド／シート／ドキュメント／サイト）までを1つの指示で終わらせたいとき。モデルを選ばず最適なモデルを自動で割り当てる使い方</p>
+        <p class="pnote">クレジット制：Plus $24.99/月（年払い $19.99/月）で10,000クレジット/月、Pro $249.99/月（年払い $199.99/月）で125,000クレジット/月。Free は100クレジット/日</p>
+        <p class="src">出典：<a href="https://www.genspark.ai/ja/blog/genspark-ai-workspace-6" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="genspark">
+        <div class="mhead"><h3>Genspark Deep Research</h3><span class="tier">専用</span></div>
+        <p class="tagline">一次ソースを巡回して引用付きレポートを返す調査専用エージェント。2026年11月に Baseten と共同開発した調査専用モデルが既定になった</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">Web調査</span><span class="cap">引用付きレポート</span><span class="cap">表整理</span><span class="cap">複数ソース照合</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>一次ソースがWebに揃うテーマの収集・表整理・初稿。数値は原典照合を経てから対外資料に使う前提で割り振る</p>
+        <p class="pnote">クレジット制（エージェント実行として消費）。実測では Plus 枠内で消費が観測されない回もあった</p>
+        <p class="src">出典：<a href="https://www.genspark.ai/genspark-landing.html" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="genspark">
+        <div class="mhead"><h3>AI Slides（Gen-1 Slides）</h3><span class="tier">専用</span></div>
+        <p class="tagline">Genspark初の自社モデル Gen-1 Slides を既定に使うスライド生成。公式発表では Claude Opus 5 相当のデッキ品質を 1/17 の価格で提供</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">スライド生成</span><span class="cap">PPTX／PDF出力</span><span class="cap">ファクトチェック</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>提案スライドや説明デッキの初稿を速く作りたいとき</p>
+        <p class="pnote">クレジット制。Standard モードの既定モデルが Gen-1 Slides</p>
+        <p class="src">出典：<a href="https://www.genspark.ai/business/press" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="genspark">
+        <div class="mhead"><h3>Media Studio（画像・動画／MAI-Image-2.7・Redraw）</h3><span class="tier">専用</span></div>
+        <p class="tagline">画像・動画の生成と編集を担うスタジオ。2026年11月に文字描画に強い MAI-Image-2.7 と、部分だけを塗って差し替える Redraw が追加された</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">画像生成</span><span class="cap">画像内テキスト</span><span class="cap">部分修正（Redraw）</span><span class="cap">動画生成</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>看板・ポスター・サムネイルなど文字入り画像（MAI-Image-2.7 が既定候補）と、構図を保ったままの一部差し替え</p>
+        <p class="pnote">クレジット制。MAI-Image-2.7 は CLI 経由で1枚約20クレジット（実測）。Redraw は Web UI 限定で CLI からは到達できない</p>
+        <p class="src">出典：<a href="https://www.genspark.ai/business/press" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="genspark">
+        <div class="mhead"><h3>Office／Build スイート（Sheets・Docs・GenMail・Design・AgentBase）</h3><span class="tier">標準</span></div>
+        <p class="tagline">Workspace 6.0 のツール群。オフィススイート（スライド・シート・ドキュメント・GenMail）とビルドスイート（Design・コード・AgentBase）を1つのワークスペースに統合</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">シート</span><span class="cap">ドキュメント</span><span class="cap">メール（GenMail）</span><span class="cap">デザイン</span><span class="cap">ダッシュボード構築（AgentBase）</span><span class="cap">コード</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>表計算・文書・メール処理・簡易ダッシュボードなど、日常のオフィス作業を同じ文脈のまま回したいとき</p>
+        <p class="pnote">クレジット制。Plus は 50GB、Pro は 1TB の AI Drive を含む</p>
+        <p class="src">出典：<a href="https://www.genspark.ai/ja/blog/genspark-ai-workspace-6" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-microsoft">
+    <div class="vhead">
+      <span class="vnum">07</span>
+      <h2>Microsoft（Copilot）</h2>
+      <a class="vdocs" href="https://www.microsoft.com/en-us/copilot/pricing/enterprise" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">単一モデルではなく、OpenAI の GPT 系と Anthropic の Claude 系などを「モデル選択（LLM choice）」で切り替えて使う業務プラットフォーム。強みはモデルそのものより、メール・会議・ファイル・チャットを横断する Work IQ による業務データへのグラウンディングと、Word／Excel／PowerPoint／Outlook／Teams の中での実行にある。料金はトークン単価ではなく、ユーザー単位のシート課金（Enterprise $30/月、Business $21/月）＋高度機能の従量課金（Copilot Credits。対象として Copilot Cowork／Code／Autopilot／Work IQ API が料金ページに明示されている）。開発者向けには GitHub Copilot が別ラインで提供され、企業向けには従量課金のみの「Copilot access」プランも追加されている。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="microsoft">
+        <div class="mhead"><h3>Microsoft 365 Copilot</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">Word・Excel・PowerPoint・Outlook・Teams の中で動く業務用 Copilot 本体。メール・会議・ファイル・チャットを横断する Work IQ（旧 Microsoft Graph グラウンディング）で、自社の業務データを踏まえて回答する</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">業務データ連携（Work IQ）</span><span class="cap">モデル選択（LLM choice）</span><span class="cap">Copilot in Word／Excel／PowerPoint／Outlook／Teams</span><span class="cap">音声</span><span class="cap">企業データ保護（EDP）</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>Microsoft 365 を業務基盤にしている組織で、文書作成・会議要約・メール処理・データ分析を既存アプリの中で完結させたいとき</p>
+        <p class="pnote">シート課金：Enterprise は $30/ユーザー/月（年払い）。中小向け Copilot Business は $21/ユーザー/月（年払い、2026年12月31日まで $18 のプロモーションあり）。対象の Microsoft 365 プランが前提。一部の高度な AI 機能は従量課金</p>
+        <p class="src">出典：<a href="https://www.microsoft.com/en-us/copilot/pricing/enterprise" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="microsoft">
+        <div class="mhead"><h3>Microsoft Copilot Chat</h3><span class="tier">標準</span></div>
+        <p class="tagline">Web グラウンディングの AI チャット。対象の Microsoft 365 サブスクリプションを持つ Entra アカウント ユーザーは追加費用なしで利用でき、Outlook 内の Copilot と Copilot アプリも含まれる</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">Web検索グラウンディング</span><span class="cap">ファイルアップロード</span><span class="cap">企業データ保護（EDP）</span><span class="cap">エージェント利用（従量）</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>有料ライセンスを全員分買う前に、まずチャット型 AI を業務で試したいとき。業務データへの自動グラウンディングは有料版との差分になる</p>
+        <p class="pnote">追加費用なし（対象 Microsoft 365 プランに含まれる）。組織が作ったカスタムエージェントの利用は従量課金</p>
+        <p class="src">出典：<a href="https://www.microsoft.com/en-us/copilot/pricing/enterprise" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="microsoft">
+        <div class="mhead"><h3>Copilot エージェント（Researcher／Analyst／Facilitator・Copilot Cowork）</h3><span class="tier">専用</span></div>
+        <p class="tagline">Microsoft 純正の構築済みエージェント群。Researcher は多段調査、Analyst はデータ分析、Facilitator は会議運営を担い、Copilot Cowork はタスクを任せると実行まで進める</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">多段調査（Researcher）</span><span class="cap">データ分析（Analyst）</span><span class="cap">会議支援（Facilitator）</span><span class="cap">タスク実行（Cowork）</span><span class="cap">Sales／Service／Finance エージェント</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>調査レポートの下調べやデータ集計など、単発の質問ではなく「仕事の単位」で AI に任せたいとき</p>
+        <p class="pnote">構築済みエージェントは Microsoft 365 Copilot ライセンスに含まれる。Copilot Cowork・Code・Autopilot など高度なエージェント機能は従量課金（Copilot Credits）</p>
+        <p class="src">出典：<a href="https://www.microsoft.com/en-us/copilot/pricing/enterprise" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="microsoft">
+        <div class="mhead"><h3>Copilot Studio／Agent Builder</h3><span class="tier">専用</span></div>
+        <p class="tagline">自社向けエージェントを作るためのローコード基盤。Microsoft 365 Copilot ライセンスには Microsoft 365 内で使う内部エージェントの構築が含まれ、単体版では外部チャネルへの公開やモデル選択の自由度が広がる</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">エージェント構築</span><span class="cap">ワークフロー自動化</span><span class="cap">外部データ接続（コネクタ）</span><span class="cap">Teams／SharePoint／Web への公開</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>社内問い合わせ対応や定型業務の自動化など、自社専用のエージェントを作って Microsoft 365 の中で運用したいとき</p>
+        <p class="pnote">エージェントの利用量は Copilot Credits の従量課金が基本。ライセンスを持つユーザーの補助的なカスタムエージェント利用は追加費用なしの場合がある</p>
+        <p class="src">出典：<a href="https://www.microsoft.com/en-us/copilot/pricing/business?ocid=cmm2nvxwm2c" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="microsoft">
+        <div class="mhead"><h3>GitHub Copilot</h3><span class="tier">専用</span></div>
+        <p class="tagline">開発者向けの Copilot。IDE の補完・チャット・エージェント実行・コードレビュー・CLI を提供し、複数モデルから選択できる（Microsoft 傘下の GitHub が提供）</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">コード補完</span><span class="cap">コーディングエージェント</span><span class="cap">コードレビュー</span><span class="cap">Copilot CLI</span><span class="cap">マルチモデル選択</span><span class="cap">プルリクエスト要約</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>GitHub を中心に開発しているチームの補完・エージェント実行・レビュー支援。補完は無制限でクレジットを消費しない</p>
+        <p class="pnote">個人向け：Free $0、Pro $10/月（AI クレジット1,500/月）、Pro+ $39/月（同7,000/月）、Max $100/月（同20,000/月）。組織向け：Business $19/シート/月（同1,900/ユーザー/月）、Enterprise $39/シート/月（同3,900/ユーザー/月）。超過分は $0.01/クレジット。このほか企業向けに、GitHub Enterprise Cloud ライセンス保持者はシート料 $0（スタンドアロンは $10/ユーザー/月）で従量課金のみの「Copilot access」プランがある（付帯クレジットなし）</p>
+        <p class="src">出典：<a href="https://docs.github.com/copilot/get-started/plans" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-deepseek">
+    <div class="vhead">
+      <span class="vnum">08</span>
+      <h2>DeepSeek</h2>
+      <a class="vdocs" href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">中国の DeepSeek が提供するモデル API。V4 世代は MoE 構成で、Flash（高速・低価格）と Pro（上位）の2ライン。料金は時間帯で変動し、平日のピーク時間帯（01:00–04:00・06:00–10:00 UTC、中国の祝日を除く）はオフピークの2倍になる。キャッシュヒット時の入力料金が大幅に安い設計で、Flash の重みは MIT ライセンスで公開されている。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="deepseek">
+        <div class="mhead"><h3>DeepSeek V4.1-Flash</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">MoE モデルの高速・低価格ライン。現在のビルドは DeepSeek-V4.1-Flash-1214（2026年12月14日切替）。重みは MIT ライセンスで公開されている</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.15 <span class="pu">入力</span> ／ $0.6 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">384,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力（ネイティブVision）</span><span class="cap">思考／非思考の切替</span><span class="cap">ツール呼び出し（Tool Calls）</span><span class="cap">JSON出力</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>コードや推論を低価格で大量に回したいとき。キャッシュヒット時の入力料金が極端に安いため、同じ文脈を繰り返し使う処理と相性がよい</p>
+        <p class="pnote">オフピーク価格。キャッシュヒット入力は $0.003。ピーク時間帯（平日 01:00–04:00・06:00–10:00 UTC、中国の祝日を除く）は2倍</p>
+        <p class="src">出典：<a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="deepseek">
+        <div class="mhead"><h3>DeepSeek V4-Pro</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">V4 世代の上位モデル（ビルド：DeepSeek-V4-Pro-0813）。1M 文脈と最大384K出力を持つ</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$0.66 <span class="pu">入力</span> ／ $1.98 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">384,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>Flash では性能が足りないコード・推論タスクを、DeepSeek の価格帯のまま上位モデルで処理したいとき</p>
+        <p class="pnote">オフピーク価格。キャッシュヒット入力は $0.022。ピーク時間帯（平日 01:00–04:00・06:00–10:00 UTC、中国の祝日を除く）は2倍</p>
+        <p class="src">出典：<a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section>
+
+<section class="note-box" id="about-data">
+  <h2>このDBについて</h2>
+  <ul>
+    <li>掲載値は2026年12月21日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
+    <li>「向いている用途」は、公式の案内と仕様をもとに編集部が整理した目安です。</li>
+    <li>このDBは、AIニュース・キュレーション「Brilligent AI Briefing」の姉妹コンテンツです。日々のAIの動きはそちらで扱っています。</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="fb">BRILLIGENT</div>
+  <nav>
+    <a href="https://curation.brilligent.inc/">Brilligent AI Briefing</a>
+    <a href="https://www.brilligent.inc/">株式会社Brilligent 公式サイト</a>
+  </nav>
+  <p>運営：株式会社Brilligent</p>
+  <p class="disc">本ページの情報は2026年12月21日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
+</footer>
+
+</div>
+<script>
+(function() {
+  var chips = document.querySelectorAll('#filters .chip');
+  chips.forEach(function(ch) {
+    ch.addEventListener('click', function() {
+      chips.forEach(function(c) { c.classList.remove('on'); });
+      ch.classList.add('on');
+      var f = ch.getAttribute('data-f');
+      document.querySelectorAll('.vsec').forEach(function(sec) {
+        var show = (f === 'all') || (sec.id === 'v-' + f);
+        sec.style.display = show ? '' : 'none';
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
