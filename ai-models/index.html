@@ -84,8 +84,8 @@ footer nav a{color:var(--ink);}
 <header class="site-header">
   <div class="utility">
     <span>GENERATIVE AI MODEL DATABASE</span>
-    <span>最終確認：2026年12月21日</span>
-    <span>// 全35モデル・8ベンダー</span>
+    <span>最終確認：2026年12月22日</span>
+    <span>// 全42モデル・12ベンダー</span>
   </div>
   <div class="masthead">
     <div class="brand">BRILLIGENT</div>
@@ -104,7 +104,7 @@ footer nav a{color:var(--ink);}
   <div class="kicker">// OFFICIAL-SOURCE FIRST</div>
   <h2>モデルの比較は、<span class="hl">公式ドキュメントの数字</span>から。</h2>
   <p>Anthropic、OpenAI、Google、xAI、Meta、Genspark、Microsoft、DeepSeekの主要モデルについて、料金、文脈長、最大出力、対応機能を各ベンダーの公式ページで確認し、1つの表に整理しました。料金は特記がない限り、APIの100万トークンあたりのUSD価格（入力／出力）です。シート課金やクレジット制のサービスは、その旨と公式の料金体系を併記しています。</p>
-  <div class="meta-line">LAST CHECKED: 2026-12-21 ／ SOURCES: OFFICIAL DOCS ONLY</div>
+  <div class="meta-line">LAST CHECKED: 2026-12-22 ／ SOURCES: OFFICIAL DOCS ONLY</div>
 </section>
 
 <section class="cmp-sec" id="tokui">
@@ -124,7 +124,7 @@ footer nav a{color:var(--ink);}
 
 <div class="filters" id="filters">
   <button class="chip on" data-f="all">すべて</button>
-  <button class="chip" data-f="anthropic">Anthropic（Claude）</button><button class="chip" data-f="openai">OpenAI</button><button class="chip" data-f="google">Google（Gemini）</button><button class="chip" data-f="xai">xAI（Grok）</button><button class="chip" data-f="meta">Meta</button><button class="chip" data-f="genspark">Genspark</button><button class="chip" data-f="microsoft">Microsoft（Copilot）</button><button class="chip" data-f="deepseek">DeepSeek</button>
+  <button class="chip" data-f="anthropic">Anthropic（Claude）</button><button class="chip" data-f="openai">OpenAI</button><button class="chip" data-f="google">Google（Gemini）</button><button class="chip" data-f="xai">xAI（Grok）</button><button class="chip" data-f="meta">Meta</button><button class="chip" data-f="genspark">Genspark</button><button class="chip" data-f="microsoft">Microsoft（Copilot）</button><button class="chip" data-f="deepseek">DeepSeek</button><button class="chip" data-f="sakana">Sakana AI</button><button class="chip" data-f="sbintuitions">SB Intuitions（Sarashina）</button><button class="chip" data-f="pfn">Preferred Networks（PLaMo）</button><button class="chip" data-f="fixstars">Fixstars（Inference Cloud）</button>
 </div>
 
 <section class="vsec" id="v-anthropic">
@@ -133,7 +133,7 @@ footer nav a{color:var(--ink);}
       <h2>Anthropic（Claude）</h2>
       <a class="vdocs" href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">全モデルがテキスト＋画像入力、テキスト出力、多言語、ビジョン、ツール使用に対応。公式の案内は「迷ったら Opus 5.5 から。高度な推論や長期のエージェント作業には Fable 5.2」。このほか認証が必要な Claude Mythos 5.2（Fable 5.2 と同スペック・同価格）がアクティブとして掲載されている。</p>
+    <p class="vnote">全モデルがテキスト＋画像入力、テキスト出力、多言語、ビジョン、ツール使用に対応。公式の案内は「迷ったら Opus 5.6 から。高度な推論や長期のエージェント作業には Fable 5.2」。このほか認証が必要な Claude Mythos 5.2（Fable 5.2 と同スペック・同価格）がアクティブとして掲載されている。今回、Opus と Sonnet が 5.5 から 5.6 へ更新された（価格据え置き、カットオフ2026年10月）。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="anthropic">
         <div class="mhead"><h3>Claude Fable 5.2</h3><span class="tier">旗艦</span></div>
@@ -152,17 +152,17 @@ footer nav a{color:var(--ink);}
         <p class="pnote">ステータスはアクティブ（認証が必要）。Claude API／Amazon Bedrock／Google Cloud／Microsoft Foundry で提供</p>
         <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
       </article><article class="mcard" data-vendor="anthropic">
-        <div class="mhead"><h3>Claude Opus 5.5</h3><span class="tier">標準</span></div>
+        <div class="mhead"><h3>Claude Opus 5.6</h3><span class="tier">標準</span></div>
         <p class="tagline">長時間のエージェント型コーディングとナレッジワーク向け。公式が「まずここから」と案内する標準モデル</p>
-        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$4 <span class="pu">入力</span> ／ $20 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$4 <span class="pu">入力</span> ／ $20 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年10月</span></div>
         <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span><span class="cap">適応的思考（常時有効）</span></div>
         <p class="best"><span class="bkey">向いている用途</span>ほとんどのワークロードの起点。コーディングと知識作業の主力</p>
         
         <p class="src">出典：<a href="https://platform.claude.com/docs/ja/models/overview" target="_blank" rel="noopener">公式ドキュメント</a></p>
       </article><article class="mcard" data-vendor="anthropic">
-        <div class="mhead"><h3>Claude Sonnet 5.5</h3><span class="tier">標準</span></div>
+        <div class="mhead"><h3>Claude Sonnet 5.6</h3><span class="tier">標準</span></div>
         <p class="tagline">速度と知能のバランスが最も良いモデル</p>
-        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$2 <span class="pu">入力</span> ／ $10 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年6月</span></div>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$2 <span class="pu">入力</span> ／ $10 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">2026年10月</span></div>
         <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">多言語</span><span class="cap">ビジョン</span><span class="cap">ツール使用</span><span class="cap">適応的思考</span></div>
         <p class="best"><span class="bkey">向いている用途</span>日常のエージェント作業・文章生成を速く回したいとき</p>
         
@@ -225,7 +225,7 @@ footer nav a{color:var(--ink);}
       <h2>Google（Gemini）</h2>
       <a class="vdocs" href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">主力は最上位の Gemini 4 Carbon、Gemini 4 Neon、効率型の Gemini 4 Argon、日常向けの Gemini 4 Hydrogen、Gemini Helium（いずれも文脈1M）、Gemini 3.8 Flash。専用モデルは世代交代が進み、音声対話は Gemini Live 1／Live Duplex 1／Gemini 4 Live、TTS は Gemini 3.8 Flash TTS／Flash-Lite TTS、画像生成は Nano Banana 3／2.1 系、動画は Gemini Omni 1.2 Flash（gemini-omni-1.2-flash）、文字起こしは Gemini Transcribe 1／Transcribe Live 1（旧 Gemini 3.5 Transcribe は旧世代となり移行が推奨される）。このほかワールド生成の Genie 4、音楽生成の Lyria 4 がある。Gemini 4 Argon は非推奨となり2026年12月15日にAI Studioで選択不可、APIはCarbonへ自動移行する。Imagen 4 は終了、Lyria RealTime は2026年12月15日に終了。Gemini 2.5 系は廃止となり、2.5 Flash へのリクエストは 3.5 Flash-Lite へ、2.5 Pro は 3.8 Flash へ自動移行する。Gemini 4 Carbon／Argon は2026年12月1日から通常価格 $4／$20。2027年1月12日から全 Gemini 4 モデルでキャッシュ書き込みが基本入力価格の1.25倍になることが料金ページで予告されている。</p>
+    <p class="vnote">主力は最上位の Gemini 4 Carbon、Gemini 4 Neon、効率型の Gemini 4 Argon、日常向けの Gemini 4 Hydrogen、Gemini Helium（いずれも文脈1M）、Gemini 3.8 Flash。専用モデルは世代交代が進み、音声対話は Gemini Live 1／Live Duplex 1／Gemini 4 Live、TTS は Gemini 3.8 Flash TTS／Flash-Lite TTS、画像生成は Nano Banana 3／2.1 系、動画は Gemini Omni Flash（gemini-omni-flash）、文字起こしは Gemini Transcribe 1／Transcribe Live 1（旧 Gemini 3.5 Transcribe は旧世代となり移行が推奨される）。このほかワールド生成の Genie 4、音楽生成の Lyria 4 がある。Gemini 4 Argon は非推奨となり2026年12月15日にAI Studioで選択不可、APIはCarbonへ自動移行する。Imagen 4 は終了、Lyria RealTime は2026年12月15日に終了。Gemini 2.5 系は廃止となり、2.5 Flash へのリクエストは 3.5 Flash-Lite へ、2.5 Pro は 3.8 Flash へ自動移行する。Gemini 4 Carbon／Argon は2026年12月1日から通常価格 $4／$20。2027年1月12日から全 Gemini 4 モデルでキャッシュ書き込みが基本入力価格の1.25倍になることが料金ページで予告されている。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="google">
         <div class="mhead"><h3>Gemini 4 Carbon</h3><span class="tier">旗艦</span></div>
@@ -325,7 +325,7 @@ footer nav a{color:var(--ink);}
       <h2>Meta</h2>
       <a class="vdocs" href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">Muse シリーズは役割分担型のポートフォリオ：最難課題向け Muse Wonder、コーディングとエージェント向け Muse Spark、反復作業向けの最小・最効率モデル Muse Ember（Meta 公式ブログ、2026年11月9日）。Ember は現行バージョン 1.1（$0.07／$0.35、長文脈プレミアムなし）が加わり、1.0 も併存する。Ember／Spark／Wonder は Google Cloud と Oracle Cloud でも提供される。3モデルとも文脈1,048,576トークン、テキスト・画像・音声・動画・PDF入力に対応。今回も Meta ブログの取得がブロックされたためブログ由来の内容は前回検証済みを維持し、価格は公式料金ページ（dev.meta.ai）で確認した。</p>
+    <p class="vnote">Muse シリーズは役割分担型のポートフォリオ：最難課題向け Muse Wonder、コーディングとエージェント向け Muse Spark、反復作業向けの最小・最効率モデル Muse Ember（Meta 公式ブログ、2026年11月9日）。Ember は現行バージョン 1.1（$0.07／$0.35、長文脈プレミアムなし）が加わり、1.0 も併存する。Ember／Spark／Wonder は Google Cloud と Oracle Cloud でも提供される。3モデルとも文脈1,048,576トークン、テキスト・画像・音声・動画・PDF入力に対応。今回も Meta ブログの取得がブロックされたためブログ由来の内容は前回検証済みを維持し、価格は公式料金ページ（dev.meta.ai）で確認した前回値を維持した。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="meta">
         <div class="mhead"><h3>Muse Wonder</h3><span class="tier">旗艦</span></div>
@@ -367,7 +367,7 @@ footer nav a{color:var(--ink);}
       <h2>Genspark</h2>
       <a class="vdocs" href="https://www.genspark.ai/business/pricing?to=pricing&amp;from=%2Ffr%2Fagents%2Fgenspark-super-agent" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">単一モデルではなく、80以上のモデルを Mixture-of-Agents で束ねる統合ワークスペース。現行世代は AI Workspace 6.0（2026年7月）で、記憶レイヤー SecondBrain、知能エンジン Super Agent、ビルド／オフィス／コンテンツの各スイート、協働レイヤー GenTeam の4層構成。料金はトークン単価ではなくプラン＋クレジット制（Plus は本人の利用プラン）。新機能は公式ブログと Newsroom で随時発表され、このダッシュボードの日次更新でも確認対象に含まれる。Newsroom の最新掲載は2026年12月7日付けユーザー事例で、前回確認以降の新製品・新機能発表なし。</p>
+    <p class="vnote">単一モデルではなく、80以上のモデルを Mixture-of-Agents で束ねる統合ワークスペース。現行世代は AI Workspace 6.0（2026年7月）で、記憶レイヤー SecondBrain、知能エンジン Super Agent、ビルド／オフィス／コンテンツの各スイート、協働レイヤー GenTeam の4層構成。料金はトークン単価ではなくプラン＋クレジット制（Plus は本人の利用プラン）。法人向けは Team $35/シート/月（年払い、月払い $40）で10,000クレジット/シート/月、Enterprise はカスタム（20,000クレジット/シート/月）。新機能は公式ブログと Newsroom で随時発表され、このダッシュボードの日次更新でも確認対象に含まれる。Newsroom の最新掲載は2026年12月7日付けユーザー事例で、前回確認以降の新製品・新機能発表なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="genspark">
         <div class="mhead"><h3>Genspark Super Agent（AI Workspace 6.0）</h3><span class="tier">旗艦</span></div>
@@ -487,12 +487,108 @@ footer nav a{color:var(--ink);}
         <p class="src">出典：<a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener">公式ドキュメント</a></p>
       </article>
     </div>
+  </section><section class="vsec" id="v-sakana">
+    <div class="vhead">
+      <span class="vnum">09</span>
+      <h2>Sakana AI</h2>
+      <a class="vdocs" href="https://sakana.ai/namazu/" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">Sakana AI の日本語特化LLM。ベースはオープンモデルの Kimi K2.6 で、日本語と日本の業務文脈に合わせた追加学習を行っている。料金は米ドル建ての従量課金（月額費用なし）。公式FAQでは、データ処理の国内完結は保証しておらず、入力は初期設定で学習・改良に利用される場合がある（コンソール設定からオプトアウト可）。法人向けでは円建て支払いやゼロデータ保持（ZDR）も相談可能とされる。今回も料金・FAQ表記に変更なし。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="sakana">
+        <div class="mhead"><h3>Sakana Namazu</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">オープンモデル Kimi K2.6 をベースに、日本語と日本の業務文脈へ独自チューニングした日本語特化LLM。モデル自身が Web検索とコード実行まで担う</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$1.9 <span class="pu">入力</span> ／ $6 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">256,000 トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">日本語特化</span><span class="cap">Web検索（内蔵）</span><span class="cap">コード実行（内蔵）</span><span class="cap">OpenAI互換API</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>敬語や商習慣を含む日本語の業務文書・メール処理、日本の文脈が要る調査や問題解決。ただし公式FAQでデータ処理の国内完結は保証されておらず、入力は初期設定で学習・改良に利用される場合がある（コンソール設定でオプトアウト可）点に注意</p>
+        <p class="pnote">米ドル建て請求（公式の円換算参考値は入力 約¥304／出力 約¥960、$1=¥160換算）。キャッシュ済み入力 $0.30。Web検索 $7／1,000回・コード実行 $0.12／時間は別料金。2026年12月1日に現行価格へ改定</p>
+        <p class="src">出典：<a href="https://sakana.ai/namazu/" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-sbintuitions">
+    <div class="vhead">
+      <span class="vnum">10</span>
+      <h2>SB Intuitions（Sarashina）</h2>
+      <a class="vdocs" href="https://sarashina.ai" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI。Sarashinaサービス無償ベータ版（2026年10月13日開始、終了日未定）では、文章生成の Sarashina3 mini／nano に加え、embedding／rerank／guard／translate の計6モデルを1つのAPIで提供する。有償価格は未公表で、現行は無料・レート制限あり（mini は 6 RPM）。ベータ期間中は利用データが品質向上・改善に活用される場合がある。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="sbintuitions">
+        <div class="mhead"><h3>Sarashina3 mini</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI「Sarashina」の文章生成・対話モデル。Sarashinaサービス無償ベータ版（2026年10月13日開始）で提供</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">日本語</span><span class="cap">文章生成・対話</span><span class="cap">API</span><span class="cap">Webチャット</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>国産モデルの日本語対話や日本文化QAの評価用。同じAPIで embedding／rerank／guard／translate／nano も使えるため、日本語RAGの部品一式を国産で揃える検証に向く。ベータ期間中は利用データが品質向上・改善に活用される場合がある</p>
+        <p class="pnote">価格未公表。現在は無償ベータ版（無料）。レート制限があり、mini は 6 RPM と小さめ。有償プランの価格は未発表</p>
+        <p class="src">出典：<a href="https://www.sbintuitions.co.jp/en/news/press/20261013_01/" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-pfn">
+    <div class="vhead">
+      <span class="vnum">11</span>
+      <h2>Preferred Networks（PLaMo）</h2>
+      <a class="vdocs" href="https://plamo.preferredai.jp/api" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">Preferred Networks が国内でフルスクラッチ開発する国産基盤モデル PLaMo のフラッグシップ。料金は円建てで、Standardプラン（入力60円／出力250円・税抜）は入出力を学習に使わず、推論処理は国内完結で ZDR（入出力データの非保持）にも対応する。無料の Free プランは入出力が学習利用される区分。オンプレミス提供もあり、データを外に出せない組織でも使える。PFN は弱み（STEM／Code、Web検索QA）も公式ブログで明記している。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="pfn">
+        <div class="mhead"><h3>PLaMo 3.1 Prime</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">PFN が国内でフルスクラッチ開発する国産基盤モデルのフラッグシップ。推論／非推論を1モデルで切り替えるハイブリッド推論に、Web検索と出典付きレポートの Deep Research を搭載（2026年10月27日提供開始）</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$60 <span class="pu">入力</span> ／ $250 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">262,144 トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">日本語</span><span class="cap">ハイブリッド推論（推論／非推論の切替）</span><span class="cap">Web検索</span><span class="cap">Deep Research</span><span class="cap">OpenAI互換API</span><span class="cap">オンプレミス提供</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>事実性・忠実性を重視する調査業務や、データを国内・社内で完結させたい用途。PFN 自身が STEM／Code と Web検索QA は比較対象の全モデル以下と弱みを明記しているため、その領域は他モデルとの併用が前提</p>
+        <p class="pnote">Standardプラン・税抜（税込は入力66円／出力275円）。128Kトークンまでの単価。Freeプランは無料（利用上限あり、入出力は学習利用の対象）。Web検索・Deep Research は検索1回ごとに別課金。Standard は入出力を学習に使わず、推論処理は国内完結・ZDR（非保持）対応</p>
+        <p class="src">出典：<a href="https://plamo.preferredai.jp/api" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
+  </section><section class="vsec" id="v-fixstars">
+    <div class="vhead">
+      <span class="vnum">12</span>
+      <h2>Fixstars（Inference Cloud）</h2>
+      <a class="vdocs" href="https://www.fixstars.com/en/products-services/inference-cloud" target="_blank" rel="noopener">公式ドキュメント</a>
+    </div>
+    <p class="vnote">単一モデルではなく、オープンウェイトモデルを Fixstars が国内のGPUサーバーで最適化して提供する推論クラウド（Fixstars Inference Cloud）。全モデルの推論が日本国内で完結し、入出力は保存されず学習にも使われない（Zero Data Retention）を明言する点が特徴。料金は円建ての従量課金で固定費・最低料金なし。2026年12月21日から Inkling 2 Small と GLM-5.3-Flash が追加され、ロリポップ！AIゲートウェイ経由でも利用可能になった。利用経路は Fixstars との直接契約（日本国内の法人のみ・請求書払い）のほか、FastMetal やロリポップ！AIゲートウェイ経由もある。公式英語ページでは GLM-5.3 を $0.0669／$1.34、DeepSeek-V4.1-Flash-1017 を $0.30／$1.20 と表記している。</p>
+    <div class="mgrid">
+      <article class="mcard" data-vendor="fixstars">
+        <div class="mhead"><h3>GLM-5.3（Fixstars Inference Cloud）</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">Z.ai のオープンウェイトモデル GLM-5.3 を、Fixstars が NVFP4 量子化と独自最適化を施して国内GPUサーバーから提供。複雑なソフトウェア開発と長時間のエージェントタスクが得意</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$10.49 <span class="pu">入力</span> ／ $210 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">コード</span><span class="cap">エージェント</span><span class="cap">OpenAI互換API</span><span class="cap">国内完結・ZDR</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>開発元へデータを送らず国内サーバーで完結させたいコード生成・エージェント処理。入出力は保存されず、学習にも使われない</p>
+        <p class="pnote">税抜。キャッシュ読み出し 10.34円。Z.ai 公式API（入力 $1.40／出力 $4.40）と比べ、入力は約1/20の単価</p>
+        <p class="src">出典：<a href="https://www.fixstars.com/en/products-services/inference-cloud" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="fixstars">
+        <div class="mhead"><h3>DeepSeek-V4.1-Flash-1017（Fixstars Inference Cloud）</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">DeepSeek の高速モデルを国内GPUサーバーから提供。料金は DeepSeek 公式APIと同額で、キャッシュ読み出しが安い</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$48 <span class="pu">入力</span> ／ $192 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">コード</span><span class="cap">IDE補完・チャット</span><span class="cap">OpenAI互換API</span><span class="cap">国内完結・ZDR</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>キャッシュ利用の多いコーディングやIDE補完を、国内完結のまま公式同額で回したいとき</p>
+        <p class="pnote">税抜。公式英語ページでは $0.30／$1.20（DeepSeek公式と同額）、キャッシュ読み出し $0.006 と表記</p>
+        <p class="src">出典：<a href="https://www.fixstars.com/en/products-services/inference-cloud" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="fixstars">
+        <div class="mhead"><h3>GLM-5.3-Flash（Fixstars Inference Cloud）</h3><span class="tier">高速・低価格</span></div>
+        <p class="tagline">GLM-5 シリーズ初のネイティブ・マルチモーダルモデル（Z.ai）。2026年12月21日に Fixstars Inference Cloud へ追加</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$11.25 <span class="pu">入力</span> ／ $37.5 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">1M トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力（マルチモーダル）</span><span class="cap">OpenAI互換API</span><span class="cap">国内完結・ZDR</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>画像を含む入力を、国内完結のまま低価格で処理したいとき</p>
+        <p class="pnote">税抜。キャッシュ読み出し 2.25円</p>
+        <p class="src">出典：<a href="https://news.fixstars.com/en/7784/" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="fixstars">
+        <div class="mhead"><h3>Inkling 2 Small（Fixstars Inference Cloud）</h3><span class="tier">標準</span></div>
+        <p class="tagline">Thinking Machines Lab の MoE オープンモデル。2026年12月21日に Fixstars Inference Cloud へ追加</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">$45 <span class="pu">入力</span> ／ $150 <span class="pu">出力</span></span><span class="punit">100万トークンあたり・USD</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">OpenAI互換API</span><span class="cap">国内完結・ZDR</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>国内完結の推論基盤の上で、DeepSeek／GLM 以外のモデルも同じ条件で試したいとき</p>
+        <p class="pnote">税抜。キャッシュ読み出し 4.5円</p>
+        <p class="src">出典：<a href="https://news.fixstars.com/en/7784/" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article>
+    </div>
   </section>
 
 <section class="note-box" id="about-data">
   <h2>このDBについて</h2>
   <ul>
-    <li>掲載値は2026年12月21日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
+    <li>掲載値は2026年12月22日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
     <li>「向いている用途」は、公式の案内と仕様をもとに編集部が整理した目安です。</li>
     <li>このDBは、AIニュース・キュレーション「Brilligent AI Briefing」の姉妹コンテンツです。日々のAIの動きはそちらで扱っています。</li>
   </ul>
@@ -505,7 +601,7 @@ footer nav a{color:var(--ink);}
     <a href="https://www.brilligent.inc/">株式会社Brilligent 公式サイト</a>
   </nav>
   <p>運営：株式会社Brilligent</p>
-  <p class="disc">本ページの情報は2026年12月21日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
+  <p class="disc">本ページの情報は2026年12月22日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
 </footer>
 
 </div>
