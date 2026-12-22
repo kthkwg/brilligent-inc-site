@@ -47,4 +47,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://www.brilligent.inc/sitemap.xml
+Sitemap: https://brilligent.inc/sitemap.xml

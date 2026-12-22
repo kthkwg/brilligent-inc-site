@@ -9,7 +9,7 @@
 - 資本金：1,000万円
 - 代表者：代表取締役CEO 和賀勝彦（Katsuhiko Waga）
 - 所在地：東京都港区港南四丁目6番8−1607号
-- お問い合わせ：info@brilligent.inc（フォーム：https://www.brilligent.inc/contact.html）
+- お問い合わせ：info@brilligent.inc（フォーム：https://brilligent.inc/contact.html）
 
 ## 事業内容
 
@@ -27,23 +27,23 @@
 
 ## ページ一覧
 
-- [トップ](https://www.brilligent.inc/)：事業概要と支援の考え方
-- [支援内容](https://www.brilligent.inc/service.html)：技術顧問、技術組織診断などの支援メニュー
-- [代表紹介](https://www.brilligent.inc/founder.html)：代表取締役CEO 和賀勝彦の経歴
-- [会社概要](https://www.brilligent.inc/about.html)：会社情報
-- [お問い合わせ](https://www.brilligent.inc/contact.html)：相談・問い合わせフォーム
-- [外部CTO LP](https://www.brilligent.inc/lp/cto/)：CTO不在の会社向けに、CTOの仕事の分解と外部CTOという選択肢を解説
-- [IPO準備・IT統制 LP](https://www.brilligent.inc/lp/ipo/)：IPOで見られるIT領域の全体像と、IT統制整備の進め方を解説
-- [スタートアップ投資 LP](https://www.brilligent.inc/lp/investment/)：出資と技術・組織の伴走を一体で提供する投資の考え方
-- [AI事業継続（BCP）診断](https://www.brilligent.inc/ai-bcp/)：AIが止まった日に備え、AI依存の棚卸しと損失試算から備えを設計する診断サービス
-- [技術組織診断 LP](https://www.brilligent.inc/lp/diagnosis/)：技術組織を5つの領域で棚卸しし、優先順位付きの改善計画に落とす診断を解説
-- [エンジニア採用・人事制度設計 LP](https://www.brilligent.inc/lp/hr/)：採用と評価制度を一体で設計する考え方を解説
-- [AI・システム開発支援 LP](https://www.brilligent.inc/lp/ai/)：「何を作るべきか」の整理から入る開発支援の考え方を解説
-- [FDE採用・育成支援 LP](https://www.brilligent.inc/lp/fde/)：FDEの要件定義・選考設計・90日の育成・計測までを一つの設計で支援
-- [AI駆動開発エンジニア育成支援 LP](https://www.brilligent.inc/lp/aidd/)：作るのはAI。責任は、人間。原則を自社の実践の型に落とし込む、開発組織向けの育成支援を解説
-- [AIOコンサルティング LP](https://www.brilligent.inc/lp/aio/)：AIの回答に、御社は載っていますか。ChatGPTやPerplexity等のAIの回答に言及・引用される状態を、実測と実装で作る支援を解説
+- [トップ](https://brilligent.inc/)：事業概要と支援の考え方
+- [支援内容](https://brilligent.inc/service.html)：技術顧問、技術組織診断などの支援メニュー
+- [代表紹介](https://brilligent.inc/founder.html)：代表取締役CEO 和賀勝彦の経歴
+- [会社概要](https://brilligent.inc/about.html)：会社情報
+- [お問い合わせ](https://brilligent.inc/contact.html)：相談・問い合わせフォーム
+- [外部CTO LP](https://brilligent.inc/lp/cto/)：CTO不在の会社向けに、CTOの仕事の分解と外部CTOという選択肢を解説
+- [IPO準備・IT統制 LP](https://brilligent.inc/lp/ipo/)：IPOで見られるIT領域の全体像と、IT統制整備の進め方を解説
+- [スタートアップ投資 LP](https://brilligent.inc/lp/investment/)：出資と技術・組織の伴走を一体で提供する投資の考え方
+- [AI事業継続（BCP）診断](https://brilligent.inc/ai-bcp/)：AIが止まった日に備え、AI依存の棚卸しと損失試算から備えを設計する診断サービス
+- [技術組織診断 LP](https://brilligent.inc/lp/diagnosis/)：技術組織を5つの領域で棚卸しし、優先順位付きの改善計画に落とす診断を解説
+- [エンジニア採用・人事制度設計 LP](https://brilligent.inc/lp/hr/)：採用と評価制度を一体で設計する考え方を解説
+- [AI・システム開発支援 LP](https://brilligent.inc/lp/ai/)：「何を作るべきか」の整理から入る開発支援の考え方を解説
+- [FDE採用・育成支援 LP](https://brilligent.inc/lp/fde/)：FDEの要件定義・選考設計・90日の育成・計測までを一つの設計で支援
+- [AI駆動開発エンジニア育成支援 LP](https://brilligent.inc/lp/aidd/)：作るのはAI。責任は、人間。原則を自社の実践の型に落とし込む、開発組織向けの育成支援を解説
+- [AIOコンサルティング LP](https://brilligent.inc/lp/aio/)：AIの回答に、御社は載っていますか。ChatGPTやPerplexity等のAIの回答に言及・引用される状態を、実測と実装で作る支援を解説
 - [無料AIO診断ツール](https://aio-check.brilligent.inc/)：URLを入力するとAIO（AI検索）技術対応度を100点満点で即時採点する無料ツール
-- [AI駆動開発エンジニア育成支援](https://www.brilligent.inc/service.html#aidd)：デジタル庁の実践ガイドブックの原則を自社の開発実践に落とし込んだ、開発組織向けのエンジニア育成支援。中核教材「AI駆動開発実践講座」（全30レッスン・確認テスト50問・ワークシート）、OEM提供にも対応
+- [AI駆動開発エンジニア育成支援](https://brilligent.inc/service.html#aidd)：デジタル庁の実践ガイドブックの原則を自社の開発実践に落とし込んだ、開発組織向けのエンジニア育成支援。中核教材「AI駆動開発実践講座」（全30レッスン・確認テスト50問・ワークシート）、OEM提供にも対応
 - [MATCHA X](https://www.matcha-x.com/)：同社が運営する抹茶ブランドの公式サイト
 - [Startup Briefing](https://startup.brilligent.inc/)：スタートアップの資金調達・経営ニュースを日次で届ける専門メディア
 - [AI Briefing](https://curation.brilligent.inc/)：AIの重要ニュースと実務への影響を日次でキュレーション
