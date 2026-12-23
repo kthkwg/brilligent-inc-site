@@ -84,8 +84,8 @@ footer nav a{color:var(--ink);}
 <header class="site-header">
   <div class="utility">
     <span>GENERATIVE AI MODEL DATABASE</span>
-    <span>最終確認：2026年12月23日</span>
-    <span>// 全42モデル・12ベンダー</span>
+    <span>最終確認：2026年12月24日</span>
+    <span>// 全43モデル・12ベンダー</span>
   </div>
   <div class="masthead">
     <div class="brand">BRILLIGENT</div>
@@ -104,7 +104,7 @@ footer nav a{color:var(--ink);}
   <div class="kicker">// OFFICIAL-SOURCE FIRST</div>
   <h2>モデルの比較は、<span class="hl">公式ドキュメントの数字</span>から。</h2>
   <p>Anthropic、OpenAI、Google、xAI、Meta、Genspark、Microsoft、DeepSeekの主要モデルについて、料金、文脈長、最大出力、対応機能を各ベンダーの公式ページで確認し、1つの表に整理しました。料金は特記がない限り、APIの100万トークンあたりのUSD価格（入力／出力）です。シート課金やクレジット制のサービスは、その旨と公式の料金体系を併記しています。</p>
-  <div class="meta-line">LAST CHECKED: 2026-12-23 ／ SOURCES: OFFICIAL DOCS ONLY</div>
+  <div class="meta-line">LAST CHECKED: 2026-12-24 ／ SOURCES: OFFICIAL DOCS ONLY</div>
 </section>
 
 <section class="cmp-sec" id="tokui">
@@ -512,16 +512,24 @@ footer nav a{color:var(--ink);}
       <h2>SB Intuitions（Sarashina）</h2>
       <a class="vdocs" href="https://sarashina.ai" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI。Sarashinaサービス無償ベータ版（2026年10月13日開始、終了日未定）では、文章生成の Sarashina3 mini／nano に加え、embedding／rerank／guard／translate の計6モデルを1つのAPIで提供する。有償価格は未公表で、現行は無料・レート制限あり（mini は 6 RPM）。ベータ期間中は利用データが品質向上・改善に活用される場合がある。</p>
+    <p class="vnote">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI。Sarashina3 mini は2026年11月27日をもって提供終了し、後継は思考モデルの Sarashina3.2 mini thinking。現行は9モデル（3.2 mini thinking／3.2v nano thinking／3 nano／guard／embedding／rerank／3.2 translate／3.2 ASR／3.2 TTS）を1つのAPIで提供し、2026年12月3日には画像入力対応の Sarashina3.2v nano thinking が追加された（translate は Sarashina3 translate の後継 3.2 translate に更新、音声モデル ASR／TTS も追加済み）。Sarashinaサービス無償ベータ版（2026年10月13日開始、終了日未定）は継続し、有償価格は未公表で現行は無料・レート制限あり（モデルごとに個別適用）。ベータ期間中は利用データが品質向上・改善に活用される場合がある。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="sbintuitions">
-        <div class="mhead"><h3>Sarashina3 mini</h3><span class="tier">旗艦</span></div>
-        <p class="tagline">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI「Sarashina」の文章生成・対話モデル。Sarashinaサービス無償ベータ版（2026年10月13日開始）で提供</p>
+        <div class="mhead"><h3>Sarashina3.2 mini thinking</h3><span class="tier">旗艦</span></div>
+        <p class="tagline">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI「Sarashina」の思考モデル。思考レベル（reasoning_effort）を制御でき、複雑な推論や多段階の計画に適する。2026年11月27日に提供終了した Sarashina3 mini の後継で、Sarashinaサービス無償ベータ版で提供</p>
         <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">128,000 トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
-        <div class="caps"><span class="cap">テキスト</span><span class="cap">日本語</span><span class="cap">文章生成・対話</span><span class="cap">API</span><span class="cap">Webチャット</span></div>
-        <p class="best"><span class="bkey">向いている用途</span>国産モデルの日本語対話や日本文化QAの評価用。同じAPIで embedding／rerank／guard／translate／nano も使えるため、日本語RAGの部品一式を国産で揃える検証に向く。ベータ期間中は利用データが品質向上・改善に活用される場合がある</p>
-        <p class="pnote">価格未公表。現在は無償ベータ版（無料）。レート制限があり、mini は 6 RPM と小さめ。有償プランの価格は未発表</p>
-        <p class="src">出典：<a href="https://www.sbintuitions.co.jp/en/news/press/20261013_01/" target="_blank" rel="noopener">公式ドキュメント</a></p>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">日本語</span><span class="cap">文章生成・対話</span><span class="cap">思考モデル（reasoning_effortで制御）</span><span class="cap">ツール呼び出し（Tool-calling）</span><span class="cap">API</span><span class="cap">Webチャット</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>国産モデルの日本語対話や日本文化QAの評価用。思考レベルを調整できるため複雑な推論にも使え、同じAPIで nano／embedding／rerank／guard／translate／音声モデルも使えるため、日本語RAGの部品一式を国産で揃える検証に向く。ベータ期間中は利用データが品質向上・改善に活用される場合がある</p>
+        <p class="pnote">価格未公表・無償ベータ（無料）。有償プランの価格は未発表。レート制限あり（モデルごとに個別適用）</p>
+        <p class="src">出典：<a href="https://docs.sarashina.ai/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
+      </article><article class="mcard" data-vendor="sbintuitions">
+        <div class="mhead"><h3>Sarashina3.2v nano thinking</h3><span class="tier">専用</span></div>
+        <p class="tagline">画像とテキストを受け取るマルチモーダル思考モデル（2026年12月3日リリース）。画像の内容説明や画像に関する質問応答など、画像を踏まえた推論向けで、APIでのみ提供</p>
+        <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">32,000 トークン</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
+        <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">日本語</span><span class="cap">思考モデル（reasoning_effortで制御）</span><span class="cap">API</span></div>
+        <p class="best"><span class="bkey">向いている用途</span>日本語の画像理解を国産モデルで試したいとき。APIのみの提供で、入力画像は PNG／JPEG・1リクエスト1枚まで</p>
+        <p class="pnote">価格未公表・無償ベータ（無料）で提供</p>
+        <p class="src">出典：<a href="https://docs.sarashina.ai/models" target="_blank" rel="noopener">公式ドキュメント</a></p>
       </article>
     </div>
   </section><section class="vsec" id="v-pfn">
@@ -589,7 +597,7 @@ footer nav a{color:var(--ink);}
 <section class="note-box" id="about-data">
   <h2>このDBについて</h2>
   <ul>
-    <li>掲載値は2026年12月23日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
+    <li>掲載値は2026年12月24日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
     <li>「向いている用途」は、公式の案内と仕様をもとに編集部が整理した目安です。</li>
     <li>このDBは、AIニュース・キュレーション「Brilligent AI Briefing」の姉妹コンテンツです。日々のAIの動きはそちらで扱っています。</li>
   </ul>
@@ -602,7 +610,7 @@ footer nav a{color:var(--ink);}
     <a href="https://brilligent.inc/">株式会社Brilligent 公式サイト</a>
   </nav>
   <p>運営：株式会社Brilligent</p>
-  <p class="disc">本ページの情報は2026年12月23日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
+  <p class="disc">本ページの情報は2026年12月24日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
 </footer>
 
 </div>
