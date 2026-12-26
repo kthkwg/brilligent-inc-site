@@ -29,6 +29,7 @@
 
 - [トップ](https://brilligent.inc/)：事業概要と支援の考え方
 - [支援内容](https://brilligent.inc/service.html)：技術顧問、技術組織診断などの支援メニュー
+- [技術顧問・外部CTO](https://brilligent.inc/tech-advisor.html)：技術顧問とCTO代行・正社員CTO採用の違いの比較表、進め方、費用、よくある質問をまとめた専用ページ
 - [代表紹介](https://brilligent.inc/founder.html)：代表取締役CEO 和賀勝彦の経歴
 - [会社概要](https://brilligent.inc/about.html)：会社情報
 - [お問い合わせ](https://brilligent.inc/contact.html)：相談・問い合わせフォーム
