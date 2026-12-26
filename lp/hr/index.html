@@ -259,6 +259,10 @@
 <script>
   (function () {
     var KEY = 'brilligent-cookie-consent';
+    if (new URLSearchParams(location.search).has('cookie-reset')) {
+      try { localStorage.removeItem(KEY); } catch (e) {}
+      if (typeof gtag === 'function') { gtag('consent', 'update', { analytics_storage: 'denied' }); }
+    }
     var stored = null;
     try { stored = localStorage.getItem(KEY); } catch (e) {}
     if (stored) return;
