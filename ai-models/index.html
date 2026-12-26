@@ -77,11 +77,15 @@ footer nav{display:flex; gap:16px; flex-wrap:wrap; margin:8px 0;}
 footer nav a{color:var(--ink);}
 .disc{color:#4a4640; font-size:12px; margin-top:8px;}
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5DCH2XY51"></script>
+<!-- Google tag (gtag.js) with Consent Mode -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted' });
+  try { if (localStorage.getItem('brilligent-cookie-consent') === 'granted') { gtag('consent', 'update', { analytics_storage: 'granted' }); } } catch (e) {}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J5DCH2XY51"></script>
+<script>
   gtag('js', new Date());
   gtag('config', 'G-J5DCH2XY51');
 </script>
@@ -637,6 +641,45 @@ footer nav a{color:var(--ink);}
     });
   });
 })();
+</script>
+
+<style>
+  .cookie-banner { position:fixed; left:16px; right:16px; bottom:16px; z-index:9999; background:#0b3d2c; color:#fff; border-radius:12px; padding:16px 18px; box-shadow:0 8px 28px rgba(0,0,0,.28); display:none; }
+  .cookie-banner.show { display:block; }
+  .cookie-banner p { margin:0 0 12px; font-size:13.5px; line-height:1.7; }
+  .cookie-banner a { color:#ffd98a; text-decoration:underline; }
+  .cookie-banner .cb-actions { display:flex; gap:10px; flex-wrap:wrap; }
+  .cookie-banner button { border:0; border-radius:8px; padding:9px 20px; font-size:14px; cursor:pointer; }
+  .cookie-banner .cb-accept { background:#fff; color:#0b3d2c; font-weight:700; }
+  .cookie-banner .cb-decline { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.6); }
+  @media (min-width:768px) { .cookie-banner { left:auto; max-width:520px; } }
+</style>
+<div class="cookie-banner" id="cookie-banner" role="region" aria-label="Cookieの利用について">
+  <p>当サイトでは、サイトの利用状況を把握し改善するため、Cookieを使用しています（Google Analytics 4等）。詳しくは<a href="/privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+  <div class="cb-actions">
+    <button type="button" class="cb-accept" id="cb-accept">同意する</button>
+    <button type="button" class="cb-decline" id="cb-decline">同意しない</button>
+  </div>
+</div>
+<script>
+  (function () {
+    var KEY = 'brilligent-cookie-consent';
+    var stored = null;
+    try { stored = localStorage.getItem(KEY); } catch (e) {}
+    if (stored) return;
+    var banner = document.getElementById('cookie-banner');
+    if (!banner) return;
+    banner.classList.add('show');
+    function decide(value) {
+      try { localStorage.setItem(KEY, value); } catch (e) {}
+      if (value === 'granted' && typeof gtag === 'function') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+      banner.classList.remove('show');
+    }
+    document.getElementById('cb-accept').addEventListener('click', function () { decide('granted'); });
+    document.getElementById('cb-decline').addEventListener('click', function () { decide('denied'); });
+  })();
 </script>
 </body>
 </html>
