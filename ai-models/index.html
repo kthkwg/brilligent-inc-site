@@ -96,7 +96,7 @@ footer nav a{color:var(--ink);}
 <header class="site-header">
   <div class="utility">
     <span>GENERATIVE AI MODEL DATABASE</span>
-    <span>最終確認：2027年1月1日</span>
+    <span>最終確認：2027年1月2日</span>
     <span>// 全45モデル・12ベンダー</span>
   </div>
   <div class="masthead">
@@ -116,7 +116,7 @@ footer nav a{color:var(--ink);}
   <div class="kicker">// OFFICIAL-SOURCE FIRST</div>
   <h2>モデルの比較は、<span class="hl">公式ドキュメントの数字</span>から。</h2>
   <p>Anthropic、OpenAI、Google、xAI、Meta、Genspark、Microsoft、DeepSeekの主要モデルについて、料金、文脈長、最大出力、対応機能を各ベンダーの公式ページで確認し、1つの表に整理しました。料金は特記がない限り、APIの100万トークンあたりのUSD価格（入力／出力）です。シート課金やクレジット制のサービスは、その旨と公式の料金体系を併記しています。</p>
-  <div class="meta-line">LAST CHECKED: 2027-01-01 ／ SOURCES: OFFICIAL DOCS ONLY</div>
+  <div class="meta-line">LAST CHECKED: 2027-01-02 ／ SOURCES: OFFICIAL DOCS ONLY</div>
 </section>
 
 <section class="cmp-sec" id="tokui">
@@ -196,7 +196,7 @@ footer nav a{color:var(--ink);}
       <h2>OpenAI</h2>
       <a class="vdocs" href="https://developers.openai.com/api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">全モデルがテキスト＋画像入力、多言語、ビジョンに対応し、Responses API と SDK で提供される。旗艦は GPT-6.3 Astra、バランス型は GPT-6.2 Sol。専用ラインとして、サイバー防御向けの Daybreak（GPT-6-Cyber 等）とライフサイエンス向け GPT-Rosalind がある。</p>
+    <p class="vnote">全モデルがテキスト＋画像入力、多言語、ビジョンに対応し、Responses API と SDK で提供される。旗艦は GPT-6.3 Astra、バランス型は GPT-6.2 Sol。専用ラインとして、サイバー防御向けの Daybreak（GPT-6-Cyber 等）とライフサイエンス向け GPT-Rosalind がある。今回も変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="openai">
         <div class="mhead"><h3>GPT-6.3 Astra</h3><span class="tier">旗艦</span></div>
@@ -238,7 +238,7 @@ footer nav a{color:var(--ink);}
       <h2>Google（Gemini）</h2>
       <a class="vdocs" href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">主力は最上位の Gemini 4 Carbon、Gemini 4 Neon、効率型の Gemini 4 Argon、日常向けの Gemini 4 Hydrogen、Gemini Helium（いずれも文脈1M）、Gemini 3.8 Flash。専用モデルは世代交代が進み、音声対話は Gemini Live 1／Live Duplex 1／Gemini 4 Live、TTS は Gemini 3.8 Flash TTS／Flash-Lite TTS、画像生成は Nano Banana 3／2.1 系、動画は Gemini Omni Flash（gemini-omni-flash）、文字起こしは Gemini Transcribe 1／Transcribe Live 1（旧 Gemini 3.5 Transcribe は旧世代となり移行が推奨される）。このほかワールド生成の Genie 4、音楽生成の Lyria 4 がある。Gemini 4 Argon は非推奨となり2026年12月15日にAI Studioで選択不可、APIはCarbonへ自動移行する。Imagen 4 は終了、Lyria RealTime は2026年12月15日に終了。Gemini 2.5 系は廃止となり、2.5 Flash へのリクエストは 3.5 Flash-Lite へ、2.5 Pro は 3.8 Flash へ自動移行する。Gemini 4 Carbon／Argon は2026年12月1日から通常価格 $4／$20。Gemini 3.8 Flash は期間限定価格が終了し2027年1月1日から $1.50／$7.50。2027年1月12日から全 Gemini 4 モデルでキャッシュ書き込みが基本入力価格の1.25倍になることが料金ページで予告されている。</p>
+    <p class="vnote">主力は最上位の Gemini 4 Carbon、Gemini 4 Neon、効率型の Gemini 4 Argon、日常向けの Gemini 4 Hydrogen、Gemini Helium（いずれも文脈1M）、Gemini 3.8 Flash。Gemini 4 Argon は非推奨となり2026年12月15日にAI Studioで選択不可、APIはCarbonへ自動移行する。Gemini 3.8 Flash は期間限定価格が終了し2027年1月1日から $1.50／$7.50。2027年1月12日から全 Gemini 4 モデルでキャッシュ書き込みが基本入力価格の1.25倍になることが料金ページで予告されている。今回もこの内容を再確認し変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="google">
         <div class="mhead"><h3>Gemini 4 Carbon</h3><span class="tier">旗艦</span></div>
@@ -304,7 +304,7 @@ footer nav a{color:var(--ink);}
       <h2>xAI（Grok）</h2>
       <a class="vdocs" href="https://docs.x.ai/docs/models" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">テキスト／コードは Grok 4.7 が通常利用向けの主力で、新たに Grok 5 Beta（grok-5-beta）がベータ掲載された（コーディング・エージェント・ナレッジワーク向けフロンティアモデル、ベータ50%オフ、選定されたエンタープライズチーム限定）。音声と画像・動画は専用 API で提供される。検索ツールを有効にしない限り、学習データ以降の出来事は知らない点に注意。</p>
+    <p class="vnote">テキスト／コードは Grok 4.7 が通常利用向けの主力で、Grok 5 Beta（grok-5-beta）がベータ掲載されている（コーディング・エージェント・ナレッジワーク向けフロンティアモデル、ベータ50%オフ、選定されたエンタープライズチーム限定）。音声と画像・動画は専用 API で提供される。今回も変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="xai">
         <div class="mhead"><h3>Grok 5 Beta</h3><span class="tier">旗艦</span></div>
@@ -346,7 +346,7 @@ footer nav a{color:var(--ink);}
       <h2>Meta</h2>
       <a class="vdocs" href="https://research.meta.ai/blog/muse-ember" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">Muse シリーズは役割分担型のポートフォリオ：最難課題向け Muse Wonder、コーディングとエージェント向け Muse Spark、反復作業向けの最小・最効率モデル Muse Ember（Meta 公式ブログ、2026年11月9日）。Ember は現行バージョン 1.1（$0.07／$0.35、長文脈プレミアムなし）が加わり、1.0 も併存する。Ember／Spark／Wonder は Google Cloud と Oracle Cloud でも提供される。3モデルとも文脈1,048,576トークン、テキスト・画像・音声・動画・PDF入力に対応。今回も Meta ブログの取得がブロックされたためブログ由来の内容は前回検証済みを維持し、価格は公式料金ページ（dev.meta.ai）で確認した前回値を維持した。</p>
+    <p class="vnote">Muse シリーズは役割分担型のポートフォリオ：最難課題向け Muse Wonder、コーディングとエージェント向け Muse Spark、反復作業向けの最小・最効率モデル Muse Ember（Meta 公式ブログ、2026年11月9日）。Ember は現行バージョン 1.1（$0.07／$0.35、長文脈プレミアムなし）が加わり、1.0 も併存する。今回も Meta ブログの取得がブロックされたためブログ由来の内容は前回検証済みを維持した。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="meta">
         <div class="mhead"><h3>Muse Wonder</h3><span class="tier">旗艦</span></div>
@@ -388,7 +388,7 @@ footer nav a{color:var(--ink);}
       <h2>Genspark</h2>
       <a class="vdocs" href="https://www.genspark.ai/business/pricing?to=pricing&amp;from=%2Ffr%2Fagents%2Fgenspark-super-agent" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">単一モデルではなく、80以上のモデルを Mixture-of-Agents で束ねる統合ワークスペース。現行世代は AI Workspace 6.0（2026年7月）で、記憶レイヤー SecondBrain、知能エンジン Super Agent、ビルド／オフィス／コンテンツの各スイート、協働レイヤー GenTeam の4層構成。料金はトークン単価ではなくプラン＋クレジット制（Plus は本人の利用プラン）。法人向けは Team $35/シート/月（年払い、月払い $40）で10,000クレジット/シート/月、Enterprise はカスタム（20,000クレジット/シート/月）。新機能は公式ブログと Newsroom で随時発表され、このダッシュボードの日次更新でも確認対象に含まれる。Newsroom の最新掲載は2026年12月7日付けユーザー事例で、前回確認以降の新製品・新機能発表なし。一方、公式Help Center変更履歴では2026年12月16日に Marketing Studio と Motion Studio が全アカウントに開放されており、Media Studio 行に反映した。</p>
+    <p class="vnote">単一モデルではなく、80以上のモデルを Mixture-of-Agents で束ねる統合ワークスペース。現行世代は AI Workspace 6.0（2026年7月）で、料金はトークン単価ではなくプラン＋クレジット制。法人向けは Team $35/シート/月（年払い、月払い $40）で10,000クレジット/シート/月、Enterprise はカスタム（20,000クレジット/シート/月）。Newsroom と公式ブログを今回も確認し、前回確認以降の新製品・Workspace更新・料金変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="genspark">
         <div class="mhead"><h3>Genspark Super Agent（AI Workspace 6.0）</h3><span class="tier">旗艦</span></div>
@@ -438,7 +438,7 @@ footer nav a{color:var(--ink);}
       <h2>Microsoft（Copilot）</h2>
       <a class="vdocs" href="https://www.microsoft.com/en-us/copilot/pricing/enterprise" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">単一モデルではなく、OpenAI の GPT 系と Anthropic の Claude 系などを「モデル選択（LLM choice）」で切り替えて使う業務プラットフォーム。強みはモデルそのものより、メール・会議・ファイル・チャットを横断する Work IQ による業務データへのグラウンディングと、Word／Excel／PowerPoint／Outlook／Teams の中での実行にある。料金はトークン単価ではなく、ユーザー単位のシート課金（Enterprise $30/月、Business $21/月）＋高度機能の従量課金（Copilot Credits。対象として Copilot Cowork／Code／Autopilot／Work IQ API が料金ページに明示されている）。開発者向けには GitHub Copilot が別ラインで提供され、企業向けには従量課金のみの「Copilot access」プランも追加されている。</p>
+    <p class="vnote">単一モデルではなく、OpenAI の GPT 系と Anthropic の Claude 系などを「モデル選択（LLM choice）」で切り替えて使う業務プラットフォーム。料金はトークン単価ではなく、ユーザー単位のシート課金（Enterprise $30/月、Business $21/月）＋高度機能の従量課金（Copilot Credits）。今回も Enterprise $30 と GitHub Copilot の全価格を確認し変更なし（Businessページは取得テキストに価格数値が含まれなかったため前回値を維持し、$18プロモーションは2026年12月31日で終了）。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="microsoft">
         <div class="mhead"><h3>Microsoft 365 Copilot</h3><span class="tier">旗艦</span></div>
@@ -446,7 +446,7 @@ footer nav a{color:var(--ink);}
         <div class="srow"><span class="skey">料金</span><span class="sval"><span class="pv">トークン単価なし</span></span></div><div class="srow"><span class="skey">文脈長</span><span class="sval">—</span></div><div class="srow"><span class="skey">最大出力</span><span class="sval">—</span></div><div class="srow"><span class="skey">知識カットオフ</span><span class="sval">—</span></div>
         <div class="caps"><span class="cap">テキスト</span><span class="cap">画像入力</span><span class="cap">業務データ連携（Work IQ）</span><span class="cap">モデル選択（LLM choice）</span><span class="cap">Copilot in Word／Excel／PowerPoint／Outlook／Teams</span><span class="cap">音声</span><span class="cap">企業データ保護（EDP）</span></div>
         <p class="best"><span class="bkey">向いている用途</span>Microsoft 365 を業務基盤にしている組織で、文書作成・会議要約・メール処理・データ分析を既存アプリの中で完結させたいとき</p>
-        <p class="pnote">シート課金：Enterprise は $30/ユーザー/月（年払い）。中小向け Copilot Business は $21/ユーザー/月（年払い、2026年12月31日まで $18 のプロモーションあり）。対象の Microsoft 365 プランが前提。一部の高度な AI 機能は従量課金</p>
+        <p class="pnote">シート課金：Enterprise は $30/ユーザー/月（年払い）。中小向け Copilot Business は $21/ユーザー/月（年払い、$18のプロモーションは2026年12月31日で終了）。対象の Microsoft 365 プランが前提。一部の高度な AI 機能は従量課金</p>
         <p class="src">出典：<a href="https://www.microsoft.com/en-us/copilot/pricing/enterprise" target="_blank" rel="noopener">公式ドキュメント</a></p>
       </article><article class="mcard" data-vendor="microsoft">
         <div class="mhead"><h3>Microsoft Copilot Chat</h3><span class="tier">標準</span></div>
@@ -488,7 +488,7 @@ footer nav a{color:var(--ink);}
       <h2>DeepSeek</h2>
       <a class="vdocs" href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">中国の DeepSeek が提供するモデル API。V4 世代は MoE 構成で、Flash（高速・低価格）と Pro（上位）の2ライン。料金は時間帯で変動し、平日のピーク時間帯（01:00–04:00・06:00–10:00 UTC、中国の祝日を除く）はオフピークの2倍になる。キャッシュヒット時の入力料金が大幅に安い設計で、Flash の重みは MIT ライセンスで公開されている。</p>
+    <p class="vnote">中国の DeepSeek が提供するモデル API。V4 世代は MoE 構成で、Flash（高速・低価格）と Pro（上位）の2ライン。料金は時間帯で変動し、平日のピーク時間帯（01:00–04:00・06:00–10:00 UTC、中国の祝日を除く）はオフピークの2倍になる。今回もビルド・価格とも変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="deepseek">
         <div class="mhead"><h3>DeepSeek V4.1-Flash</h3><span class="tier">高速・低価格</span></div>
@@ -514,7 +514,7 @@ footer nav a{color:var(--ink);}
       <h2>Sakana AI</h2>
       <a class="vdocs" href="https://sakana.ai/namazu/" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">Sakana AI の日本語特化LLM。ベースはオープンモデルの Kimi K2.6 で、日本語と日本の業務文脈に合わせた追加学習を行っている。料金は米ドル建ての従量課金（月額費用なし）。公式FAQでは、データ処理の国内完結は保証しておらず、入力は初期設定で学習・改良に利用される場合がある（コンソール設定からオプトアウト可）。法人向けでは円建て支払いやゼロデータ保持（ZDR）も相談可能とされる。今回も料金・FAQ表記に変更なし。</p>
+    <p class="vnote">Sakana AI の日本語特化LLM。料金は米ドル建ての従量課金（月額費用なし）。公式FAQでは、データ処理の国内完結は保証しておらず、入力は初期設定で学習・改良に利用される場合がある（コンソール設定からオプトアウト可）。今回も料金・FAQ表記に変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="sakana">
         <div class="mhead"><h3>Sakana Namazu</h3><span class="tier">旗艦</span></div>
@@ -532,7 +532,7 @@ footer nav a{color:var(--ink);}
       <h2>SB Intuitions（Sarashina）</h2>
       <a class="vdocs" href="https://sarashina.ai" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">ソフトバンクグループの SB Intuitions がフルスクラッチで開発する国産生成AI。Sarashina3 mini は2026年11月27日をもって提供終了し、後継は思考モデルの Sarashina3.2 mini thinking。現行は10モデル（3.2 mini thinking／3.2v nano thinking／3 nano／guard／embedding／3.2v embedding／rerank／3.2 translate／3.2 ASR／3.2 TTS）を1つのAPIで提供し、2026年12月28日の確認でマルチモーダル埋め込みモデル Sarashina3.2v embedding が追加されていることを確認した（従来は9モデル）。Sarashinaサービス無償ベータ版（2026年10月13日開始、終了日未定）は継続し、有償価格は未公表で現行は無料・レート制限あり（モデルごとに個別適用）。ベータ期間中は利用データが品質向上・改善に活用される場合がある。</p>
+    <p class="vnote">SB Intuitions がフルスクラッチで開発する国産生成AI。現行は10モデルを1つのAPIで提供し、Sarashinaサービス無償ベータ版は継続し、有償価格は未公表で現行は無料・レート制限あり（モデルごとに個別適用）。今回も変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="sbintuitions">
         <div class="mhead"><h3>Sarashina3.2 mini thinking</h3><span class="tier">旗艦</span></div>
@@ -566,7 +566,7 @@ footer nav a{color:var(--ink);}
       <h2>Preferred Networks（PLaMo）</h2>
       <a class="vdocs" href="https://plamo.preferredai.jp/api" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">Preferred Networks が国内でフルスクラッチ開発する国産基盤モデル PLaMo のフラッグシップ。料金は円建てで、Standardプラン（入力60円／出力250円・税抜）は入出力を学習に使わず、推論処理は国内完結で ZDR（入出力データの非保持）にも対応する。無料の Free プランは入出力が学習利用される区分。オンプレミス提供もあり、データを外に出せない組織でも使える。PFN は弱み（STEM／Code、Web検索QA）も公式ブログで明記している。</p>
+    <p class="vnote">Preferred Networks が国内でフルスクラッチ開発する国産基盤モデル PLaMo のフラッグシップ。料金は円建てで、Standardプラン（入力60円／出力250円・税抜）は入出力を学習に使わず、推論処理は国内完結で ZDR にも対応する。無料の Free プランは入出力が学習利用される区分。今回も単価・区分に変更なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="pfn">
         <div class="mhead"><h3>PLaMo 3.1 Prime</h3><span class="tier">旗艦</span></div>
@@ -584,7 +584,7 @@ footer nav a{color:var(--ink);}
       <h2>Fixstars（Inference Cloud）</h2>
       <a class="vdocs" href="https://www.fixstars.com/en/products-services/inference-cloud" target="_blank" rel="noopener">公式ドキュメント</a>
     </div>
-    <p class="vnote">単一モデルではなく、オープンウェイトモデルを Fixstars が国内のGPUサーバーで最適化して提供する推論クラウド（Fixstars Inference Cloud）。全モデルの推論が日本国内で完結し、入出力は保存されず学習にも使われない（Zero Data Retention）を明言する点が特徴。料金は円建ての従量課金で固定費・最低料金なし。2026年12月21日から Inkling 2 Small と GLM-5.3-Flash が追加され、ロリポップ！AIゲートウェイ経由でも利用可能になった。利用経路は Fixstars との直接契約（日本国内の法人のみ・請求書払い）のほか、FastMetal やロリポップ！AIゲートウェイ経由もある。公式英語ページでは GLM-5.3 を $0.0669／$1.34、DeepSeek-V4.1-Flash-1017 を $0.30／$1.20 と表記している。</p>
+    <p class="vnote">オープンウェイトモデルを Fixstars が国内のGPUサーバーで最適化して提供する推論クラウド。全モデルの推論が日本国内で完結し、入出力は保存されず学習にも使われない（Zero Data Retention）。料金は円建ての従量課金で固定費・最低料金なし。2026年12月21日から Inkling 2 Small と GLM-5.3-Flash が追加されている。今回もプレスリリース最新は2026年12月21日付けのままで追加モデル・単価変更の発表なし。</p>
     <div class="mgrid">
       <article class="mcard" data-vendor="fixstars">
         <div class="mhead"><h3>GLM-5.3（Fixstars Inference Cloud）</h3><span class="tier">旗艦</span></div>
@@ -625,7 +625,7 @@ footer nav a{color:var(--ink);}
 <section class="note-box" id="about-data">
   <h2>このDBについて</h2>
   <ul>
-    <li>掲載値は2027年1月1日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
+    <li>掲載値は2027年1月2日時点で各ベンダーの公式ドキュメントを確認したものです。料金や仕様は変更されることがあるため、導入判断の際は必ず出典の公式ページで最新情報をご確認ください。</li>
     <li>「向いている用途」は、公式の案内と仕様をもとに編集部が整理した目安です。</li>
     <li>このDBは、AIニュース・キュレーション「Brilligent AI Briefing」の姉妹コンテンツです。日々のAIの動きはそちらで扱っています。</li>
   </ul>
@@ -638,7 +638,7 @@ footer nav a{color:var(--ink);}
     <a href="https://brilligent.inc/">株式会社Brilligent 公式サイト</a>
   </nav>
   <p>運営：株式会社Brilligent</p>
-  <p class="disc">本ページの情報は2027年1月1日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
+  <p class="disc">本ページの情報は2027年1月2日時点の公式情報に基づきます。価格・仕様の最新情報は各ベンダーの公式ドキュメントをご確認ください。本ページは特定のモデルやサービスの利用を推奨するものではありません。</p>
 </footer>
 
 </div>
